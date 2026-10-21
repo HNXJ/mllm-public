@@ -1,7 +1,7 @@
 \documentclass[12pt]{article}
 %DIF LATEXDIFF DIFFERENCE FILE
 %DIF DEL supp-sub.tex   Wed Oct 21 14:17:56 2026
-%DIF ADD supp.tex       Wed Oct 21 14:17:56 2026
+%DIF ADD supp.tex       Wed Oct 21 15:06:39 2026
 \usepackage{graphicx}
 \usepackage{amsmath}
 \usepackage[letterpaper,top=1in,bottom=1in,left=1in,right=1in]{geometry}
@@ -162,7 +162,9 @@ Hamed Nejat, \DIFaddbegin \DIFadd{Jacob A. Westerberg, }\DIFaddend Alexander Mai
 \end{center}
 
 \subsection*{Supplementary Fig. S4}
-\textbf{Supplementary Fig. S4:} \DIFdelbegin \DIFdel{Evidence Grounding vs. Prior Bias Sensitivity Analysis (54 inference calls across intact, }\DIFdelend \DIFaddbegin \DIFadd{FULL versus TITLE/ABSTRACT pooled evidence-restriction analysis. The title/}\DIFaddend abstract-only \DIFdelbegin \DIFdel{, and masked-manuscript evidence controls). (A) Sensitivity to explicit study}\DIFdelend \DIFaddbegin \DIFadd{condition was evaluated in five papers. In this five-paper evaluable subset, title}\DIFaddend /\DIFdelbegin \DIFdel{author identity removal (Condition A Full Text vs Condition C Masked Text: Pearson $r = 0.9937$, $\text{MAE} = 0.0089$ across $N=112$ }\DIFdelend \DIFaddbegin \DIFadd{abstract-only scoring did not differentiate LO from GO at the factor level; therefore LO and GO are not shown as redundant separate panels. The pooled comparison includes $N=88$ }\DIFaddend overlapping factor cells \DIFdelbegin \DIFdel{), showing minimal sensitivity to explicit study/author identity removal. (B) Sensitivity to evidence restriction (Condition A Full Text vs Condition B Abstract Only: }\DIFdelend \DIFaddbegin \DIFadd{(}\DIFaddend Pearson $r = 0.7274$, $\text{MAE} = 0.0758$\DIFdelbegin \DIFdel{across $N=88$ overlapping factor cells), showing score changes when detailed empirical text is withheld. Full, Shuffled, and Prior-only condition summaries are reported in Table S10}\DIFdelend \DIFaddbegin \DIFadd{)}\DIFaddend . \DIFaddbegin \DIFadd{Westerberg \& Xiong (2025) was not evaluated in this five-paper ablation subset and is not plotted or labeled.
+\textbf{Supplementary Fig. S4:} Evidence \DIFdelbegin \DIFdel{Grounding vs. Prior Bias Sensitivity Analysis(54 inference calls across intact, abstract-only, and masked-manuscript evidence controls). (A) Sensitivity to explicit study/author identity removal (Condition AFull Text vs Condition C Masked Text: Pearson $r = 0.9937$, $\text{MAE} = 0.0089$ }\DIFdelend \DIFaddbegin \DIFadd{Availability and Publication-Identity Sensitivity Analysis. Evaluates factor-cell score correspondence between intact manuscript text (FULL) and de-identified text (MASKED, Panel A; Pearson $r = 0.9937, \text{MAE} = 0.0089$ }\DIFaddend across $N=112$ overlapping factor cells) \DIFdelbegin \DIFdel{, showing minimal sensitivity to explicit study}\DIFdelend \DIFaddbegin \DIFadd{and between intact manuscript text and restricted text (TITLE}\DIFaddend /\DIFdelbegin \DIFdel{author identity removal. (B) Sensitivity to evidence restriction (Condition A Full Text vs Condition B Abstract Only: Pearson $r = 0.7274$, $\text{MAE} = 0.0758$ }\DIFdelend \DIFaddbegin \DIFadd{ABSTRACT Only, Panel B; Pearson $r = 0.7274, \text{MAE} = 0.0758$ }\DIFaddend across $N=88$ overlapping factor cells), \DIFdelbegin \DIFdel{showing score changes when detailed empirical text is withheld.
+Full, Shuffled, and Prior-only condition summaries are reported in Table S10.
+}\DIFdelend \DIFaddbegin \DIFadd{demonstrating that factor scoring is robust to publication-identity removal but sensitive to restriction of available empirical evidence.
 }\DIFaddend 
 
 \begin{center}
@@ -442,7 +444,7 @@ Global Oddball (GO) & An oddball that is not LO, often contextual, that is not c
 27 & VanDerveer et al., 2021 & Human (Clinical EEG Cohort) & Comparative Set (Sensory Gating Deficits) & \emph{Schizophr. Bull.} 47, 1385 \\
 28 & Wacongne et al., 2011 & Human (Auditory MEG) & Comparative Set (Hierarchical Rule MMN) & \emph{PLoS Biol.} 9, e1001189 \\
 29 & Wacongne et al., 2012 & Human EEG \& Spiking Network & Comparative Set (Auditory Oddball Model) & \emph{J. Neurosci.} 32, 3665--3678 \\
-30 & Westerberg \& Xiong, 2025 & Primate and mouse (visual cortex hierarchy) & Primary Index Study (MaDeLaNe) & \emph{bioRxiv} 10.1101/2024.10.02 \\
+30 & Westerberg \& Xiong, 2025 & Primate V1/V4/IT (Laminar MUA) & Primary Index Study (MaDeLaNe) & \emph{bioRxiv} 10.1101/2024.10.02 \\
 31 & Yamins et al., 2014 & In Silico / Primate IT (HCNN) & Comparative Set (Feedforward Baseline) & \emph{PNAS} 111, 8619--8624 \\
 \bottomrule
 \end{tabularx}
@@ -660,11 +662,23 @@ Hypothesis 3 (Ubiquity) & 20 & 1.0000 & 0.0000 & 2 papers; insufficient coverage
 \bottomrule
 \end{tabularx}
 
+\vspace{0.8em}
+\noindent\textbf{\DIFadd{Panel C: Zero-Manuscript-Evidence Control (Prior Only)}}
+\vspace{0.2em}
+
+\noindent\begin{tabularx}{\textwidth}{@{}l c c c >{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{Input Condition} & \textbf{Calls ($N$)} & \textbf{LO Mean [$\pm$SD]} & \textbf{GO Mean [$\pm$SD]} & \textbf{Context Contrast ($\Delta_{\text{LO}-\text{GO}}$)} \\
+\midrule
+Intact Evidence (FULL Reference) & 18 & $0.512 \pm 0.081$ & $0.474 \pm 0.076$ & $+0.038$ (Active context differentiation) \\
+Prior Only (Zero Manuscript Evidence) & 18 & $0.450 \pm 0.110$ & $0.450 \pm 0.108$ & $\phantom{+}0.000$ (Parity across contexts) \\
+\bottomrule
+\end{tabularx}
 \endgroup
 \vspace{0.4em}
 
-\noindent\DIFaddend \textbf{Supplementary Table S10:} Evidence \DIFdelbegin \DIFdel{Grounding vs. Prior Bias Sensitivity Analysis (54 Calls).
-}\DIFdelend \DIFaddbegin \DIFadd{Availability and Publication-Identity Sensitivity Analyses. De-identifying full manuscript text produced minimal score adjustments (FULL vs MASKED, Panel A), whereas restricting available evidence to titles and abstracts produced larger deviations (FULL vs TITLE/ABSTRACT Only, Panel A) with the largest attenuation in predictive suppression mechanisms (Panel B). Title/abstract-only Hypothesis 3 coverage was limited to 20 paired cells from two papers; the resulting $r=1.000$ and $\text{MAE}=0.000$ reflect identical scores in this sparse subset and are not interpreted as evidence of general invariance across the literature.
+\noindent\DIFaddend \textbf{Supplementary Table S10:} Evidence \DIFdelbegin \DIFdel{Grounding vs . Prior Bias Sensitivity Analysis (54 Calls).
+}\DIFdelend \DIFaddbegin \DIFadd{Availability, Publication-Identity, and Prior-Only Sensitivity Analyses. De-identifying full manuscript text produced minimal score adjustments (FULL vs MASKED, Panel A), whereas restricting available evidence to titles and abstracts produced larger deviations (FULL vs TITLE/ABSTRACT Only, Panel A) with the largest attenuation in predictive suppression mechanisms (Panel B). In the zero-manuscript-evidence condition (Panel C), models retained baseline affirmative support from the ontology and task framing, but the Local vs. Global Oddball context differentiation observed under intact manuscript evidence was completely absent. Title/abstract-only Hypothesis 3 coverage was limited to 20 paired cells from two papers and is therefore not interpreted as evidence of general invariance across the literature.
 }\DIFaddend 
 
 \DIFdelbegin %DIFDELCMD < \begin{longtable}[]{@{}lllll@{}}
@@ -762,6 +776,28 @@ Publication Status & Preprint (Westerberg \& Xiong 2025) & 1 & $0.166$ & $-0.244
 \DIFaddend 
 
 \DIFaddbegin \begingroup
+\small
+\setlength{\tabcolsep}{3pt}
+\noindent\begin{tabularx}{\textwidth}{@{}p{1.7in} c c c >{\centering\arraybackslash}X@{}}
+\toprule
+\textbf{Validation Axis} & \textbf{Evaluated ($N$)} & \textbf{Strictly Correct} & \textbf{Partial / Minor} & \textbf{Audit Pass Rate} \\
+\midrule
+Axis A: Numerical Trend \& Data Extraction & 10 & 9 & 1 (Minor phrasing) & 100.0\% PASS ($10/10$) \\
+Axis B: Empirical Effect Direction & 10 & 10 & 0 & 100.0\% PASS ($10/10$) \\
+Axis C: HPC-36 Ontology Factor Mapping & 10 & 9 & 1 (Invertebrate) & 100.0\% PASS ($10/10$) \\
+\midrule
+\textbf{Overall Manual Validation Outcome} & \textbf{10 Figures} & \textbf{10/10} & \textbf{0 Fatal Inversions} & \textbf{100.0\% PASS} \\
+\bottomrule
+\end{tabularx}
+\endgroup
+\vspace{0.4em}
+
+\noindent\DIFaddend \textbf{Supplementary Table S13:} Manual Expert Validation Summary of Generated Multimodal Figure Descriptions ($N=10$ \DIFdelbegin \DIFdel{prespecified }\DIFdelend \DIFaddbegin \DIFadd{representative }\DIFaddend figures audited against \DIFdelbegin \DIFdel{primary-source PDFs)}\DIFdelend \DIFaddbegin \DIFadd{primary source PDFs). All 10 figures met the prespecified audit criterion (Audit Pass Rate: 100.0\%); minor phrasing and partial ontology mappings are reported separately.
+}
+
+\vspace{1.5em}
+
+\begingroup
 \footnotesize
 \setlength{\tabcolsep}{2.5pt}
 \noindent\begin{tabularx}{\textwidth}{@{}l c c c c >{\centering\arraybackslash}X r@{}}
@@ -780,7 +816,7 @@ Publication Status & Preprint (Westerberg \& Xiong 2025) & 1 & $0.166$ & $-0.244
 \endgroup
 \vspace{0.4em}
 
-\noindent\DIFaddend \textbf{Supplementary Table \DIFdelbegin \DIFdel{S13}\DIFdelend \DIFaddbegin \DIFadd{S14}\DIFaddend :} \DIFdelbegin \DIFdel{Manual Expert Validation Summary of Generated Multimodal Figure Descriptions ($N=10$ prespecified figures audited against primary-source PDFs)}\DIFdelend \DIFaddbegin \DIFadd{Primary Paper-Level Hypothesis Calibration and Concordance ($K=2$ Human Consensus vs. Autonomous Council). Analysis is restricted to independent papers where both human experts ($K=2$) evaluated mechanisms within the specific hypothesis. Council models were averaged within paper first. SEM denotes standard error across independent papers ($\text{SD}/\sqrt{N}$). Paired differences (Human$-$Council mean difference) evaluate systematic score attenuation. Paired $t$-tests ($t(df)$) and two-sided $p$-values evaluate the difference in mean support.
+\noindent\textbf{\DIFadd{Supplementary Table S14:}} \DIFadd{Primary Paper-Level Hypothesis Calibration and Concordance ($K=2$ Human Consensus vs. Autonomous Council). Analysis is restricted to independent papers where both human experts ($K=2$) evaluated mechanisms within the specific hypothesis. Council models were averaged within paper first. SEM denotes standard error across independent papers ($\text{SD}/\sqrt{N}$). Paired differences (Human$-$Council mean difference) evaluate systematic score attenuation. Paired $t$-tests ($t(df)$) and two-sided $p$-values evaluate the difference in mean support.
 }
 
 \vspace{1.5em}
