@@ -55,7 +55,7 @@ Hamed Nejat, Jacob A. Westerberg, Alexander Maier, Jesse Spencer-Smith, and Andr
 \end{center}
 
 \subsection*{Supplementary Fig. S4}
-\textbf{Supplementary Fig. S4:} Evidence Availability and Publication-Identity Sensitivity Analysis. Evaluates factor-cell score correspondence between intact manuscript text (FULL) and de-identified text (MASKED, Panel A; Pearson $r = 0.9937, \text{MAE} = 0.0089$ across $N=112$ overlapping factor cells) and between intact manuscript text and restricted text (TITLE/ABSTRACT Only, Panel B; Pearson $r = 0.7274, \text{MAE} = 0.0758$ across $N=88$ overlapping factor cells), demonstrating that factor scoring is robust to publication-identity removal but sensitive to restriction of available empirical evidence.
+\textbf{Supplementary Fig. S4:} FULL versus TITLE/ABSTRACT pooled evidence-restriction analysis. The title/abstract-only condition was evaluated in five papers. In this five-paper evaluable subset, title/abstract-only scoring did not differentiate LO from GO at the factor level; therefore LO and GO are not shown as redundant separate panels. The pooled comparison includes $N=88$ overlapping factor cells (Pearson $r = 0.7274$, $\text{MAE} = 0.0758$). Westerberg \& Xiong (2025) was not evaluated in this five-paper ablation subset and is not plotted or labeled.
 
 \begin{center}
 \includegraphics[width=0.92\linewidth,keepaspectratio]{figures/figure_S_evidence_prior.png}
@@ -214,7 +214,7 @@ Global Oddball (GO) & An oddball that is not LO, often contextual, that is not c
 27 & VanDerveer et al., 2021 & Human (Clinical EEG Cohort) & Comparative Set (Sensory Gating Deficits) & \emph{Schizophr. Bull.} 47, 1385 \\
 28 & Wacongne et al., 2011 & Human (Auditory MEG) & Comparative Set (Hierarchical Rule MMN) & \emph{PLoS Biol.} 9, e1001189 \\
 29 & Wacongne et al., 2012 & Human EEG \& Spiking Network & Comparative Set (Auditory Oddball Model) & \emph{J. Neurosci.} 32, 3665--3678 \\
-30 & Westerberg \& Xiong, 2025 & Primate V1/V4/IT (Laminar MUA) & Primary Index Study (MaDeLaNe) & \emph{bioRxiv} 10.1101/2024.10.02 \\
+30 & Westerberg \& Xiong, 2025 & Primate and mouse (visual cortex hierarchy) & Primary Index Study (MaDeLaNe) & \emph{bioRxiv} 10.1101/2024.10.02 \\
 31 & Yamins et al., 2014 & In Silico / Primate IT (HCNN) & Comparative Set (Feedforward Baseline) & \emph{PNAS} 111, 8619--8624 \\
 \bottomrule
 \end{tabularx}
@@ -347,22 +347,10 @@ Hypothesis 3 (Ubiquity) & 20 & 1.0000 & 0.0000 & 2 papers; insufficient coverage
 \bottomrule
 \end{tabularx}
 
-\vspace{0.8em}
-\noindent\textbf{Panel C: Zero-Manuscript-Evidence Control (Prior Only)}
-\vspace{0.2em}
-
-\noindent\begin{tabularx}{\textwidth}{@{}l c c c >{\raggedright\arraybackslash}X@{}}
-\toprule
-\textbf{Input Condition} & \textbf{Calls ($N$)} & \textbf{LO Mean [$\pm$SD]} & \textbf{GO Mean [$\pm$SD]} & \textbf{Context Contrast ($\Delta_{\text{LO}-\text{GO}}$)} \\
-\midrule
-Intact Evidence (FULL Reference) & 18 & $0.512 \pm 0.081$ & $0.474 \pm 0.076$ & $+0.038$ (Active context differentiation) \\
-Prior Only (Zero Manuscript Evidence) & 18 & $0.450 \pm 0.110$ & $0.450 \pm 0.108$ & $\phantom{+}0.000$ (Parity across contexts) \\
-\bottomrule
-\end{tabularx}
 \endgroup
 \vspace{0.4em}
 
-\noindent\textbf{Supplementary Table S10:} Evidence Availability, Publication-Identity, and Prior-Only Sensitivity Analyses. De-identifying full manuscript text produced minimal score adjustments (FULL vs MASKED, Panel A), whereas restricting available evidence to titles and abstracts produced larger deviations (FULL vs TITLE/ABSTRACT Only, Panel A) with the largest attenuation in predictive suppression mechanisms (Panel B). In the zero-manuscript-evidence condition (Panel C), models retained baseline affirmative support from the ontology and task framing, but the Local vs. Global Oddball context differentiation observed under intact manuscript evidence was completely absent. Title/abstract-only Hypothesis 3 coverage was limited to 20 paired cells from two papers and is therefore not interpreted as evidence of general invariance across the literature.
+\noindent\textbf{Supplementary Table S10:} Evidence Availability and Publication-Identity Sensitivity Analyses. De-identifying full manuscript text produced minimal score adjustments (FULL vs MASKED, Panel A), whereas restricting available evidence to titles and abstracts produced larger deviations (FULL vs TITLE/ABSTRACT Only, Panel A) with the largest attenuation in predictive suppression mechanisms (Panel B). Title/abstract-only Hypothesis 3 coverage was limited to 20 paired cells from two papers; the resulting $r=1.000$ and $\text{MAE}=0.000$ reflect identical scores in this sparse subset and are not interpreted as evidence of general invariance across the literature.
 
 \vspace{1.5em}
 
@@ -407,27 +395,6 @@ Publication Status & Preprint (Westerberg \& Xiong 2025) & 1 & $0.166$ & $-0.244
 \vspace{0.4em}
 
 \noindent\textbf{Supplementary Table S12:} Corpus Subgroup Sensitivity Analysis across Taxonomic Strata. Demonstrates that council-estimated evidence support across Local and Global Oddball contexts varies by experimental modality and publication era, with Westerberg \& Xiong (2025) exhibiting a distinct negative Global Oddball profile.
-
-\vspace{1.5em}
-
-\begingroup
-\small
-\setlength{\tabcolsep}{3pt}
-\noindent\begin{tabularx}{\textwidth}{@{}p{1.7in} c c c >{\centering\arraybackslash}X@{}}
-\toprule
-\textbf{Validation Axis} & \textbf{Evaluated ($N$)} & \textbf{Strictly Correct} & \textbf{Partial / Minor} & \textbf{Audit Pass Rate} \\
-\midrule
-Axis A: Numerical Trend \& Data Extraction & 10 & 9 & 1 (Minor phrasing) & 100.0\% PASS ($10/10$) \\
-Axis B: Empirical Effect Direction & 10 & 10 & 0 & 100.0\% PASS ($10/10$) \\
-Axis C: HPC-36 Ontology Factor Mapping & 10 & 9 & 1 (Invertebrate) & 100.0\% PASS ($10/10$) \\
-\midrule
-\textbf{Overall Manual Validation Outcome} & \textbf{10 Figures} & \textbf{10/10} & \textbf{0 Fatal Inversions} & \textbf{100.0\% PASS} \\
-\bottomrule
-\end{tabularx}
-\endgroup
-\vspace{0.4em}
-
-\noindent\textbf{Supplementary Table S13:} Manual Expert Validation Summary of Generated Multimodal Figure Descriptions ($N=10$ representative figures audited against primary source PDFs). All 10 figures met the prespecified audit criterion (Audit Pass Rate: 100.0\%); minor phrasing and partial ontology mappings are reported separately.
 
 \vspace{1.5em}
 

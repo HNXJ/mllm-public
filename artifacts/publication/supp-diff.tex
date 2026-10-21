@@ -1,7 +1,7 @@
 \documentclass[12pt]{article}
 %DIF LATEXDIFF DIFFERENCE FILE
-%DIF DEL /tmp/supp_v100.tex               Mon Aug 31 14:01:28 2026
-%DIF ADD artifacts/publication/supp.tex   Mon Aug 31 14:01:26 2026
+%DIF DEL supp-sub.tex   Wed Oct 21 14:17:56 2026
+%DIF ADD supp.tex       Wed Oct 21 14:17:56 2026
 \usepackage{graphicx}
 \usepackage{amsmath}
 \usepackage[letterpaper,top=1in,bottom=1in,left=1in,right=1in]{geometry}
@@ -162,9 +162,7 @@ Hamed Nejat, \DIFaddbegin \DIFadd{Jacob A. Westerberg, }\DIFaddend Alexander Mai
 \end{center}
 
 \subsection*{Supplementary Fig. S4}
-\textbf{Supplementary Fig. S4:} Evidence \DIFdelbegin \DIFdel{Grounding vs. Prior Bias Sensitivity Analysis(54 inference calls across intact, abstract-only, and masked-manuscript evidence controls). (A) Sensitivity to explicit study/author identity removal (Condition AFull Text vs Condition C Masked Text: Pearson $r = 0.9937$, $\text{MAE} = 0.0089$ }\DIFdelend \DIFaddbegin \DIFadd{Availability and Publication-Identity Sensitivity Analysis. Evaluates factor-cell score correspondence between intact manuscript text (FULL) and de-identified text (MASKED, Panel A; Pearson $r = 0.9937, \text{MAE} = 0.0089$ }\DIFaddend across $N=112$ overlapping factor cells) \DIFdelbegin \DIFdel{, showing minimal sensitivity to explicit study}\DIFdelend \DIFaddbegin \DIFadd{and between intact manuscript text and restricted text (TITLE}\DIFaddend /\DIFdelbegin \DIFdel{author identity removal. (B) Sensitivity to evidence restriction (Condition A Full Text vs Condition B Abstract Only: Pearson $r = 0.7274$, $\text{MAE} = 0.0758$ }\DIFdelend \DIFaddbegin \DIFadd{ABSTRACT Only, Panel B; Pearson $r = 0.7274, \text{MAE} = 0.0758$ }\DIFaddend across $N=88$ overlapping factor cells), \DIFdelbegin \DIFdel{showing score changes when detailed empirical text is withheld.
-Full, Shuffled, and Prior-only condition summaries are reported in Table S10.
-}\DIFdelend \DIFaddbegin \DIFadd{demonstrating that factor scoring is robust to publication-identity removal but sensitive to restriction of available empirical evidence.
+\textbf{Supplementary Fig. S4:} \DIFdelbegin \DIFdel{Evidence Grounding vs. Prior Bias Sensitivity Analysis (54 inference calls across intact, }\DIFdelend \DIFaddbegin \DIFadd{FULL versus TITLE/ABSTRACT pooled evidence-restriction analysis. The title/}\DIFaddend abstract-only \DIFdelbegin \DIFdel{, and masked-manuscript evidence controls). (A) Sensitivity to explicit study}\DIFdelend \DIFaddbegin \DIFadd{condition was evaluated in five papers. In this five-paper evaluable subset, title}\DIFaddend /\DIFdelbegin \DIFdel{author identity removal (Condition A Full Text vs Condition C Masked Text: Pearson $r = 0.9937$, $\text{MAE} = 0.0089$ across $N=112$ }\DIFdelend \DIFaddbegin \DIFadd{abstract-only scoring did not differentiate LO from GO at the factor level; therefore LO and GO are not shown as redundant separate panels. The pooled comparison includes $N=88$ }\DIFaddend overlapping factor cells \DIFdelbegin \DIFdel{), showing minimal sensitivity to explicit study/author identity removal. (B) Sensitivity to evidence restriction (Condition A Full Text vs Condition B Abstract Only: }\DIFdelend \DIFaddbegin \DIFadd{(}\DIFaddend Pearson $r = 0.7274$, $\text{MAE} = 0.0758$\DIFdelbegin \DIFdel{across $N=88$ overlapping factor cells), showing score changes when detailed empirical text is withheld. Full, Shuffled, and Prior-only condition summaries are reported in Table S10}\DIFdelend \DIFaddbegin \DIFadd{)}\DIFaddend . \DIFaddbegin \DIFadd{Westerberg \& Xiong (2025) was not evaluated in this five-paper ablation subset and is not plotted or labeled.
 }\DIFaddend 
 
 \begin{center}
@@ -190,79 +188,23 @@ Full, Shuffled, and Prior-only condition summaries are reported in Table S10.
 
 \DIFdelbegin %DIFDELCMD < \begin{longtable}[]{@{}llll@{}}
 %DIFDELCMD < \toprule
-%DIFDELCMD < %%%
-\textbf{\DIFdel{Factor Number}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{Factor Name}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{Definition}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{Context Scope}} %DIFAUXCMD
-%DIFDELCMD < \\
+%DIFDELCMD < \textbf{Factor Number} & \textbf{Factor Name} & \textbf{Definition} & \textbf{Context Scope} \\
 %DIFDELCMD < \midrule
 %DIFDELCMD < \endhead
 %DIFDELCMD < \bottomrule
 %DIFDELCMD < \endlastfoot
-%DIFDELCMD < %%%
-\DIFdel{1 }%DIFDELCMD < & %%%
-\DIFdel{Subtractive Inhibition (SST) }%DIFDELCMD < & %%%
-\DIFdel{Linear input suppression via somatic inhibition (Somatostatin-mediated). }%DIFDELCMD < & %%%
-\DIFdel{LO+GO }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{2 }%DIFDELCMD < & %%%
-\DIFdel{Divisive Inhibition (PV) }%DIFDELCMD < & %%%
-\DIFdel{Multiplicative gain reduction (Parvalbumin-mediated). }%DIFDELCMD < & %%%
-\DIFdel{LO+GO }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{3 }%DIFDELCMD < & %%%
-\DIFdel{Inhibition (GABA) }%DIFDELCMD < & %%%
-\DIFdel{Chloride-mediated inhibition for prediction suppression. }%DIFDELCMD < & %%%
-\DIFdel{LO+GO }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{4 }%DIFDELCMD < & %%%
-\DIFdel{Habituation to Sequence }%DIFDELCMD < & %%%
-\DIFdel{Habituation suppresses local oddball response relative to a novel local oddball. }%DIFDELCMD < & %%%
-\DIFdel{LO }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{5 }%DIFDELCMD < & %%%
-\DIFdel{Synaptic Depression (Adaptation) }%DIFDELCMD < & %%%
-\DIFdel{Passive fatigue of synaptic efficacy due to repetition of stimulus. }%DIFDELCMD < & %%%
-\DIFdel{LO }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{6 }%DIFDELCMD < & %%%
-\DIFdel{Activity Suppression }%DIFDELCMD < & %%%
-\DIFdel{Reduction in firing rates for expected (predictable) stimuli. }%DIFDELCMD < & %%%
-\DIFdel{LO+GO }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{7 }%DIFDELCMD < & %%%
-\DIFdel{Selective Sharpening }%DIFDELCMD < & %%%
-\DIFdel{Signal-to-noise increase for predictable stimuli, where noise is selectively suppressed to highlight relevant information. }%DIFDELCMD < & %%%
-\DIFdel{LO+GO }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{8 }%DIFDELCMD < & %%%
-\DIFdel{Alpha/Beta Mediated Suppression }%DIFDELCMD < & %%%
-\DIFdel{Low-frequency bands (8-30Hz) associated with predictions, inhibiting prediction error signals. }%DIFDELCMD < & %%%
-\DIFdel{LO+GO }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{9 }%DIFDELCMD < & %%%
-\DIFdel{VIP-Mediated Disinhibition }%DIFDELCMD < & %%%
-\DIFdel{VIP-mediated inhibition of SST/PV neurons, leading to disinhibited pyramidal activity during prediction error. }%DIFDELCMD < & %%%
-\DIFdel{LO+GO }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{10 }%DIFDELCMD < & %%%
-\DIFdel{Precision Weighting (Gain) }%DIFDELCMD < & %%%
-\DIFdel{Top-down amplification of error units, leading to disinhibited gain in response to attended or highly precise stimuli. }%DIFDELCMD < & %%%
-\DIFdel{LO+GO }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{11 }%DIFDELCMD < & %%%
-\DIFdel{E/I Balance Shift }%DIFDELCMD < & %%%
-\DIFdel{Dynamic adjustment toward higher inhibition for predictable stimuli, leading to suppressed neural firing. }%DIFDELCMD < & %%%
-\DIFdel{LO+GO }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{12 }%DIFDELCMD < & %%%
-\DIFdel{Omission Response }%DIFDELCMD < & %%%
-\DIFdel{A generated internal signal due to absence of expected input }%DIFDELCMD < & %%%
-\DIFdel{LO+GO }%DIFDELCMD < \\
+%DIFDELCMD < 1 & Subtractive Inhibition (SST) & Linear input suppression via somatic inhibition (Somatostatin-mediated). & LO+GO \\
+%DIFDELCMD < 2 & Divisive Inhibition (PV) & Multiplicative gain reduction (Parvalbumin-mediated). & LO+GO \\
+%DIFDELCMD < 3 & Inhibition (GABA) & Chloride-mediated inhibition for prediction suppression. & LO+GO \\
+%DIFDELCMD < 4 & Habituation to Sequence & Habituation suppresses local oddball response relative to a novel local oddball. & LO \\
+%DIFDELCMD < 5 & Synaptic Depression (Adaptation) & Passive fatigue of synaptic efficacy due to repetition of stimulus. & LO \\
+%DIFDELCMD < 6 & Activity Suppression & Reduction in firing rates for expected (predictable) stimuli. & LO+GO \\
+%DIFDELCMD < 7 & Selective Sharpening & Signal-to-noise increase for predictable stimuli, where noise is selectively suppressed to highlight relevant information. & LO+GO \\
+%DIFDELCMD < 8 & Alpha/Beta Mediated Suppression & Low-frequency bands (8-30Hz) associated with predictions, inhibiting prediction error signals. & LO+GO \\
+%DIFDELCMD < 9 & VIP-Mediated Disinhibition & VIP-mediated inhibition of SST/PV neurons, leading to disinhibited pyramidal activity during prediction error. & LO+GO \\
+%DIFDELCMD < 10 & Precision Weighting (Gain) & Top-down amplification of error units, leading to disinhibited gain in response to attended or highly precise stimuli. & LO+GO \\
+%DIFDELCMD < 11 & E/I Balance Shift & Dynamic adjustment toward higher inhibition for predictable stimuli, leading to suppressed neural firing. & LO+GO \\
+%DIFDELCMD < 12 & Omission Response & A generated internal signal due to absence of expected input & LO+GO \\
 %DIFDELCMD < \end{longtable}
 %DIFDELCMD < %%%
 \DIFdelend \DIFaddbegin \begingroup
@@ -293,79 +235,23 @@ Full, Shuffled, and Prior-only condition summaries are reported in Table S10.
 
 \DIFdelbegin %DIFDELCMD < \begin{longtable}[]{@{}llll@{}}
 %DIFDELCMD < \toprule
-%DIFDELCMD < %%%
-\textbf{\DIFdel{Factor Number}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{Factor Name}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{Definition}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{Context Scope}} %DIFAUXCMD
-%DIFDELCMD < \\
+%DIFDELCMD < \textbf{Factor Number} & \textbf{Factor Name} & \textbf{Definition} & \textbf{Context Scope} \\
 %DIFDELCMD < \midrule
 %DIFDELCMD < \endhead
 %DIFDELCMD < \bottomrule
 %DIFDELCMD < \endlastfoot
-%DIFDELCMD < %%%
-\DIFdel{13 }%DIFDELCMD < & %%%
-\DIFdel{Error Unit Depolarization }%DIFDELCMD < & %%%
-\DIFdel{Supragranular pyramidal excitation driving ascending error signals. }%DIFDELCMD < & %%%
-\DIFdel{LO+GO }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{14 }%DIFDELCMD < & %%%
-\DIFdel{Gamma Oscillations (30-90Hz) }%DIFDELCMD < & %%%
-\DIFdel{High-frequency rhythms signaling ascending prediction errors. }%DIFDELCMD < & %%%
-\DIFdel{LO+GO }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{15 }%DIFDELCMD < & %%%
-\DIFdel{NMDA Receptor Activation }%DIFDELCMD < & %%%
-\DIFdel{Nonlinear amplification of error signals in superficial cortical layers. }%DIFDELCMD < & %%%
-\DIFdel{LO+GO }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{16 }%DIFDELCMD < & %%%
-\DIFdel{Feedforward Laminar Flow }%DIFDELCMD < & %%%
-\DIFdel{Supragranular-to-granular/supragranular ascending anatomical projection of errors. }%DIFDELCMD < & %%%
-\DIFdel{LO+GO }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{17 }%DIFDELCMD < & %%%
-\DIFdel{Top-Down Error Gating }%DIFDELCMD < & %%%
-\DIFdel{Feedback modulation of ascending prediction error channels. }%DIFDELCMD < & %%%
-\DIFdel{LO+GO }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{18 }%DIFDELCMD < & %%%
-\DIFdel{MMN-like Latencies }%DIFDELCMD < & %%%
-\DIFdel{Early sensory mismatch latencies (100-200ms) characteristic of local error computation. }%DIFDELCMD < & %%%
-\DIFdel{LO }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{19 }%DIFDELCMD < & %%%
-\DIFdel{P300-like Latencies }%DIFDELCMD < & %%%
-\DIFdel{Late cognitive mismatch latencies (300-500ms) characteristic of global contextual error computation. }%DIFDELCMD < & %%%
-\DIFdel{GO }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{20 }%DIFDELCMD < & %%%
-\DIFdel{Inter-Laminar Error Divergence }%DIFDELCMD < & %%%
-\DIFdel{Dissociation of error processing between granular and infragranular layers. }%DIFDELCMD < & %%%
-\DIFdel{LO+GO }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{21 }%DIFDELCMD < & %%%
-\DIFdel{Phase-Amplitude Coupling }%DIFDELCMD < & %%%
-\DIFdel{Theta/alpha phase modulation of gamma error bursts during surprise. }%DIFDELCMD < & %%%
-\DIFdel{LO+GO }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{22 }%DIFDELCMD < & %%%
-\DIFdel{Thalamic Error Routing }%DIFDELCMD < & %%%
-\DIFdel{First-order vs higher-order thalamocortical routing of sensory prediction mismatches. }%DIFDELCMD < & %%%
-\DIFdel{LO+GO }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{23 }%DIFDELCMD < & %%%
-\DIFdel{Predictive Error Attenuation }%DIFDELCMD < & %%%
-\DIFdel{Dampening of ascending prediction errors following successful model updating. }%DIFDELCMD < & %%%
-\DIFdel{LO+GO }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{24 }%DIFDELCMD < & %%%
-\DIFdel{State-Dependent Error Routing }%DIFDELCMD < & %%%
-\DIFdel{Behavioral state and arousal modulation of feedforward error gain. }%DIFDELCMD < & %%%
-\DIFdel{LO+GO }%DIFDELCMD < \\
+%DIFDELCMD < 13 & Error Unit Depolarization & Supragranular pyramidal excitation driving ascending error signals. & LO+GO \\
+%DIFDELCMD < 14 & Gamma Oscillations (30-90Hz) & High-frequency rhythms signaling ascending prediction errors. & LO+GO \\
+%DIFDELCMD < 15 & NMDA Receptor Activation & Nonlinear amplification of error signals in superficial cortical layers. & LO+GO \\
+%DIFDELCMD < 16 & Feedforward Laminar Flow & Supragranular-to-granular/supragranular ascending anatomical projection of errors. & LO+GO \\
+%DIFDELCMD < 17 & Top-Down Error Gating & Feedback modulation of ascending prediction error channels. & LO+GO \\
+%DIFDELCMD < 18 & MMN-like Latencies & Early sensory mismatch latencies (100-200ms) characteristic of local error computation. & LO \\
+%DIFDELCMD < 19 & P300-like Latencies & Late cognitive mismatch latencies (300-500ms) characteristic of global contextual error computation. & GO \\
+%DIFDELCMD < 20 & Inter-Laminar Error Divergence & Dissociation of error processing between granular and infragranular layers. & LO+GO \\
+%DIFDELCMD < 21 & Phase-Amplitude Coupling & Theta/alpha phase modulation of gamma error bursts during surprise. & LO+GO \\
+%DIFDELCMD < 22 & Thalamic Error Routing & First-order vs higher-order thalamocortical routing of sensory prediction mismatches. & LO+GO \\
+%DIFDELCMD < 23 & Predictive Error Attenuation & Dampening of ascending prediction errors following successful model updating. & LO+GO \\
+%DIFDELCMD < 24 & State-Dependent Error Routing & Behavioral state and arousal modulation of feedforward error gain. & LO+GO \\
 %DIFDELCMD < \end{longtable}
 %DIFDELCMD < %%%
 \DIFdelend \DIFaddbegin \vspace{1.2em}
@@ -398,79 +284,23 @@ Full, Shuffled, and Prior-only condition summaries are reported in Table S10.
 
 \DIFdelbegin %DIFDELCMD < \begin{longtable}[]{@{}llll@{}}
 %DIFDELCMD < \toprule
-%DIFDELCMD < %%%
-\textbf{\DIFdel{Factor Number}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{Factor Name}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{Definition}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{Context Scope}} %DIFAUXCMD
-%DIFDELCMD < \\
+%DIFDELCMD < \textbf{Factor Number} & \textbf{Factor Name} & \textbf{Definition} & \textbf{Context Scope} \\
 %DIFDELCMD < \midrule
 %DIFDELCMD < \endhead
 %DIFDELCMD < \bottomrule
 %DIFDELCMD < \endlastfoot
-%DIFDELCMD < %%%
-\DIFdel{25 }%DIFDELCMD < & %%%
-\DIFdel{Cross-Modal Ubiquity }%DIFDELCMD < & %%%
-\DIFdel{Implementation of predictive coding mechanisms across multiple sensory modalities (visual, auditory, somatosensory). }%DIFDELCMD < & %%%
-\DIFdel{LO+GO }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{26 }%DIFDELCMD < & %%%
-\DIFdel{Laminar Invariance of Principles }%DIFDELCMD < & %%%
-\DIFdel{Preservation of predictive coding laminar logic across sensory, motor, and association cortices. }%DIFDELCMD < & %%%
-\DIFdel{LO+GO }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{27 }%DIFDELCMD < & %%%
-\DIFdel{Cross-Species Homology }%DIFDELCMD < & %%%
-\DIFdel{Conservation of predictive mechanisms across rodent, non-human primate, and human neocortex. }%DIFDELCMD < & %%%
-\DIFdel{LO+GO }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{28 }%DIFDELCMD < & %%%
-\DIFdel{Scale-Free Predictive Dynamics }%DIFDELCMD < & %%%
-\DIFdel{Fractals and hierarchical self-similarity of predictive computations across temporal scales. }%DIFDELCMD < & %%%
-\DIFdel{LO+GO }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{29 }%DIFDELCMD < & %%%
-\DIFdel{Universal Error Coding }%DIFDELCMD < & %%%
-\DIFdel{Common computational principles for error generation irrespective of receptive field complexity. }%DIFDELCMD < & %%%
-\DIFdel{LO+GO }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{30 }%DIFDELCMD < & %%%
-\DIFdel{Canonical Microcircuit Generalization }%DIFDELCMD < & %%%
-\DIFdel{Universal deployment of the canonical cortical microcircuit for inference across areas. }%DIFDELCMD < & %%%
-\DIFdel{LO+GO }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{31 }%DIFDELCMD < & %%%
-\DIFdel{Cortico-Subcortical Homology }%DIFDELCMD < & %%%
-\DIFdel{Shared predictive coding architecture between neocortex and basal ganglia / cerebellum. }%DIFDELCMD < & %%%
-\DIFdel{LO+GO }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{32 }%DIFDELCMD < & %%%
-\DIFdel{Neuromodulatory Invariance }%DIFDELCMD < & %%%
-\DIFdel{Consistent cholinergic/noradrenergic precision tuning across hierarchical stages. }%DIFDELCMD < & %%%
-\DIFdel{LO+GO }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{33 }%DIFDELCMD < & %%%
-\DIFdel{Temporal Stability of Ubiquity }%DIFDELCMD < & %%%
-\DIFdel{The consistent and non-transient presence of these mechanisms across the hierarchy over long recording sessions. }%DIFDELCMD < & %%%
-\DIFdel{LO+GO }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{34 }%DIFDELCMD < & %%%
-\DIFdel{Hierarchical Order Stability }%DIFDELCMD < & %%%
-\DIFdel{Evidence that the predictive mechanism is ubiquitous and not localized to a single hierarchical pole. }%DIFDELCMD < & %%%
-\DIFdel{LO+GO }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{35 }%DIFDELCMD < & %%%
-\DIFdel{Population-Wide Ubiquity }%DIFDELCMD < & %%%
-\DIFdel{Consistency of the mechanism across diverse neural populations and cell types throughout the hierarchy. }%DIFDELCMD < & %%%
-\DIFdel{LO+GO }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{36 }%DIFDELCMD < & %%%
-\DIFdel{State-Independent Ubiquity }%DIFDELCMD < & %%%
-\DIFdel{Presence of the mechanism across different brain states (e.g., wakefulness, sleep, anesthesia) throughout the hierarchy. }%DIFDELCMD < & %%%
-\DIFdel{LO+GO }%DIFDELCMD < \\
+%DIFDELCMD < 25 & Cross-Modal Ubiquity & Implementation of predictive coding mechanisms across multiple sensory modalities (visual, auditory, somatosensory). & LO+GO \\
+%DIFDELCMD < 26 & Laminar Invariance of Principles & Preservation of predictive coding laminar logic across sensory, motor, and association cortices. & LO+GO \\
+%DIFDELCMD < 27 & Cross-Species Homology & Conservation of predictive mechanisms across rodent, non-human primate, and human neocortex. & LO+GO \\
+%DIFDELCMD < 28 & Scale-Free Predictive Dynamics & Fractals and hierarchical self-similarity of predictive computations across temporal scales. & LO+GO \\
+%DIFDELCMD < 29 & Universal Error Coding & Common computational principles for error generation irrespective of receptive field complexity. & LO+GO \\
+%DIFDELCMD < 30 & Canonical Microcircuit Generalization & Universal deployment of the canonical cortical microcircuit for inference across areas. & LO+GO \\
+%DIFDELCMD < 31 & Cortico-Subcortical Homology & Shared predictive coding architecture between neocortex and basal ganglia / cerebellum. & LO+GO \\
+%DIFDELCMD < 32 & Neuromodulatory Invariance & Consistent cholinergic/noradrenergic precision tuning across hierarchical stages. & LO+GO \\
+%DIFDELCMD < 33 & Temporal Stability of Ubiquity & The consistent and non-transient presence of these mechanisms across the hierarchy over long recording sessions. & LO+GO \\
+%DIFDELCMD < 34 & Hierarchical Order Stability & Evidence that the predictive mechanism is ubiquitous and not localized to a single hierarchical pole. & LO+GO \\
+%DIFDELCMD < 35 & Population-Wide Ubiquity & Consistency of the mechanism across diverse neural populations and cell types throughout the hierarchy. & LO+GO \\
+%DIFDELCMD < 36 & State-Independent Ubiquity & Presence of the mechanism across different brain states (e.g., wakefulness, sleep, anesthesia) throughout the hierarchy. & LO+GO \\
 %DIFDELCMD < \end{longtable}
 %DIFDELCMD < %%%
 \DIFdelend \DIFaddbegin \newpage
@@ -503,29 +333,14 @@ Full, Shuffled, and Prior-only condition summaries are reported in Table S10.
 
 \DIFdelbegin %DIFDELCMD < \begin{longtable}[]{@{}lll@{}}
 %DIFDELCMD < \toprule
-%DIFDELCMD < %%%
-\textbf{\DIFdel{Term/Context}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{Description}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{Definition (notation)}} %DIFAUXCMD
-%DIFDELCMD < \\
+%DIFDELCMD < \textbf{Term/Context} & \textbf{Description} & \textbf{Definition (notation)} \\
 %DIFDELCMD < \midrule
 %DIFDELCMD < \endhead
 %DIFDELCMD < \bottomrule
 %DIFDELCMD < \endlastfoot
-%DIFDELCMD < %%%
-\DIFdel{Oddball }%DIFDELCMD < & %%%
-\DIFdel{A surprising event, often a mismatch }%DIFDELCMD < &  %%%
-\DIFdel{= \{B\}$ given  = \{A\}$ }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{Local Oddball (LO) }%DIFDELCMD < & %%%
-\DIFdel{An oddball that is immediate or short-term, often confounded by low-level adaptation mechanisms. }%DIFDELCMD < &  %%%
-\DIFdel{= \{AB\}$ given  = \{AA\}$ }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{Global Oddball (GO) }%DIFDELCMD < & %%%
-\DIFdel{An oddball that is not LO, often contextual, that is not caused by adaptation mechanisms. }%DIFDELCMD < &  %%%
-\DIFdel{= \{AA\}$ given  = \{AB\}$ }%DIFDELCMD < \\
+%DIFDELCMD < Oddball & A surprising event, often a mismatch &  = \{B\}$ given  = \{A\}$ \\
+%DIFDELCMD < Local Oddball (LO) & An oddball that is immediate or short-term, often confounded by low-level adaptation mechanisms. &  = \{AB\}$ given  = \{AA\}$ \\
+%DIFDELCMD < Global Oddball (GO) & An oddball that is not LO, often contextual, that is not caused by adaptation mechanisms. &  = \{AA\}$ given  = \{AB\}$ \\
 %DIFDELCMD < \end{longtable}
 %DIFDELCMD < %%%
 \DIFdelend \DIFaddbegin \vspace{1.5em}
@@ -549,238 +364,42 @@ Global Oddball (GO) & An oddball that is not LO, often contextual, that is not c
 
 \DIFdelbegin %DIFDELCMD < \begin{longtable}[]{@{}lllll@{}}
 %DIFDELCMD < \toprule
-%DIFDELCMD < %%%
-\textbf{\DIFdel{\#}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{Study Identifier}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{Modality / Preparation}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{Inclusion Basis}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{Bibliographic Citation}} %DIFAUXCMD
-%DIFDELCMD < \\
+%DIFDELCMD < \textbf{\#} & \textbf{Study Identifier} & \textbf{Modality / Preparation} & \textbf{Inclusion Basis} & \textbf{Bibliographic Citation} \\
 %DIFDELCMD < \midrule
 %DIFDELCMD < \endhead
 %DIFDELCMD < \bottomrule
 %DIFDELCMD < \endlastfoot
-%DIFDELCMD < %%%
-\DIFdel{1 }%DIFDELCMD < & %%%
-\DIFdel{Attinger et al., 2017 }%DIFDELCMD < & %%%
-\DIFdel{Mouse V1 (2-Photon $\text{Ca}^{2+}$) }%DIFDELCMD < & %%%
-\DIFdel{Comparative Set (Visuomotor Mismatch) }%DIFDELCMD < & %%%
-\emph{\DIFdel{Cell}} %DIFAUXCMD
-\DIFdel{169, 1291--1302 }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{2 }%DIFDELCMD < & %%%
-\DIFdel{Bakhtiari et al., 2021 }%DIFDELCMD < & %%%
-\DIFdel{In Silico (Deep Neural Nets) }%DIFDELCMD < & %%%
-\DIFdel{Comparative Set (Hierarchical Streams) }%DIFDELCMD < & %%%
-\emph{\DIFdel{Nat. Commun.}} %DIFAUXCMD
-\DIFdel{12, 25164 }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{3 }%DIFDELCMD < & %%%
-\DIFdel{Bastos et al., 2012 }%DIFDELCMD < & %%%
-\DIFdel{In Silico / Theory (Microcircuit) }%DIFDELCMD < & %%%
-\DIFdel{Comparative Set (Canonical Microcircuit) }%DIFDELCMD < & %%%
-\emph{\DIFdel{Neuron}} %DIFAUXCMD
-\DIFdel{74, 695--708 }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{4 }%DIFDELCMD < & %%%
-\DIFdel{Bastos et al., 2020 }%DIFDELCMD < & %%%
-\DIFdel{Primate V1/V4/PFC (Laminar ECoG) }%DIFDELCMD < & %%%
-\DIFdel{Comparative Set (Laminar Rhythms) }%DIFDELCMD < & %%%
-\emph{\DIFdel{Neuron}} %DIFAUXCMD
-\DIFdel{108, 124--137 }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{5 }%DIFDELCMD < & %%%
-\DIFdel{Bekinschtein et al., 2009 }%DIFDELCMD < & %%%
-\DIFdel{Human (Scalp EEG) }%DIFDELCMD < & %%%
-\DIFdel{Comparative Set (LO vs GO Originator) }%DIFDELCMD < & %%%
-\emph{\DIFdel{PNAS}} %DIFAUXCMD
-\DIFdel{106, 1672--1677 }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{6 }%DIFDELCMD < & %%%
-\DIFdel{Chao et al., 2018 }%DIFDELCMD < & %%%
-\DIFdel{Primate Temporal/Frontal (ECoG) }%DIFDELCMD < & %%%
-\DIFdel{Comparative Set (Large-Scale Hierarchy) }%DIFDELCMD < & %%%
-\emph{\DIFdel{Nat. Commun.}} %DIFAUXCMD
-\DIFdel{9, 3188 }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{7 }%DIFDELCMD < & %%%
-\DIFdel{Friston et al., 2010 }%DIFDELCMD < & %%%
-\DIFdel{Theory (Free Energy Principle) }%DIFDELCMD < & %%%
-\DIFdel{Canonical Extension (Bayesian Inference) }%DIFDELCMD < & %%%
-\emph{\DIFdel{Nat. Rev. Neurosci.}} %DIFAUXCMD
-\DIFdel{11, 127 }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{8 }%DIFDELCMD < & %%%
-\DIFdel{Furutachi et al., 2024 }%DIFDELCMD < & %%%
-\DIFdel{Mouse V1 (2-Photon / Opto) }%DIFDELCMD < & %%%
-\DIFdel{Comparative Set (VIP/SST Disinhibition) }%DIFDELCMD < & %%%
-\emph{\DIFdel{Nature}} %DIFAUXCMD
-\DIFdel{633, 398--406 }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{9 }%DIFDELCMD < & %%%
-\DIFdel{Garrett et al., 2020 }%DIFDELCMD < & %%%
-\DIFdel{Mouse V1 (2-Photon $\text{Ca}^{2+}$) }%DIFDELCMD < & %%%
-\DIFdel{Comparative Set (Novelty vs Deviance) }%DIFDELCMD < & %%%
-\emph{\DIFdel{eLife}} %DIFAUXCMD
-\DIFdel{9, e50340 }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{10 }%DIFDELCMD < & %%%
-\DIFdel{Greedy et al., 2022 }%DIFDELCMD < & %%%
-\DIFdel{In Silico (Predictive Coding SNN) }%DIFDELCMD < & %%%
-\DIFdel{Comparative Set (Error Backpropagation) }%DIFDELCMD < & %%%
-\emph{\DIFdel{NeurIPS}} %DIFAUXCMD
-\DIFdel{35, 24213--24225 }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{11 }%DIFDELCMD < & %%%
-\DIFdel{Hertag et al., 2020 }%DIFDELCMD < & %%%
-\DIFdel{In Silico (Spiking Interneurons) }%DIFDELCMD < & %%%
-\DIFdel{Comparative Set (SST/PV Dynamics) }%DIFDELCMD < & %%%
-\emph{\DIFdel{eLife}} %DIFAUXCMD
-\DIFdel{9, e57541 }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{12 }%DIFDELCMD < & %%%
-\DIFdel{Jiang et al., 2024 }%DIFDELCMD < & %%%
-\DIFdel{In Silico (Energy-Based Model) }%DIFDELCMD < & %%%
-\DIFdel{Comparative Set (Sequence Prediction) }%DIFDELCMD < & %%%
-\emph{\DIFdel{PLOS Comput. Biol.}} %DIFAUXCMD
-\DIFdel{20, e1011801 }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{13 }%DIFDELCMD < & %%%
-\DIFdel{Keller et al., 2012 }%DIFDELCMD < & %%%
-\DIFdel{Mouse V1 (2-Photon $\text{Ca}^{2+}$) }%DIFDELCMD < & %%%
-\DIFdel{Comparative Set (Sensorimotor Mismatch) }%DIFDELCMD < & %%%
-\emph{\DIFdel{Neuron}} %DIFAUXCMD
-\DIFdel{74, 809--815 }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{14 }%DIFDELCMD < & %%%
-\DIFdel{Keller et al., 2018 }%DIFDELCMD < & %%%
-\DIFdel{Synthesis (Cortical Circuits) }%DIFDELCMD < & %%%
-\DIFdel{Comparative Set (Circuit Review) }%DIFDELCMD < & %%%
-\emph{\DIFdel{Neuron}} %DIFAUXCMD
-\DIFdel{100, 424--435 }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{15 }%DIFDELCMD < & %%%
-\DIFdel{Kiebel et al., 2008 }%DIFDELCMD < & %%%
-\DIFdel{In Silico (Hierarchical Dynamics) }%DIFDELCMD < & %%%
-\DIFdel{Comparative Set (Temporal Hierarchy) }%DIFDELCMD < & %%%
-\emph{\DIFdel{PLoS Comput. Biol.}} %DIFAUXCMD
-\DIFdel{4, e1000209 }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{16 }%DIFDELCMD < & %%%
-\DIFdel{Lao et al., 2023 }%DIFDELCMD < & %%%
-\DIFdel{Human (Auditory Scalp EEG) }%DIFDELCMD < & %%%
-\DIFdel{Comparative Set (Omission Response) }%DIFDELCMD < & %%%
-\emph{\DIFdel{Sci. Adv.}} %DIFAUXCMD
-\DIFdel{9, eabq8657 }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{17 }%DIFDELCMD < & %%%
-\DIFdel{Lee et al., 2025 }%DIFDELCMD < & %%%
-\DIFdel{In Silico (Multi-Area Network) }%DIFDELCMD < & %%%
-\DIFdel{Comparative Set (Primate Oscillations) }%DIFDELCMD < & %%%
-\emph{\DIFdel{PLOS Comput. Biol.}} %DIFAUXCMD
-\DIFdel{21, e1013469 }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{18 }%DIFDELCMD < & %%%
-\DIFdel{Mikulasch et al., 2023 }%DIFDELCMD < & %%%
-\DIFdel{In Silico / Theory (Plasticity) }%DIFDELCMD < & %%%
-\DIFdel{Comparative Set (Dendritic Error Review) }%DIFDELCMD < & %%%
-\emph{\DIFdel{Trends Neurosci.}} %DIFAUXCMD
-\DIFdel{46, 45--59 }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{19 }%DIFDELCMD < & %%%
-\DIFdel{Nejad et al., 2025 }%DIFDELCMD < & %%%
-\DIFdel{Primate / In Silico (Laminar Model) }%DIFDELCMD < & %%%
-\DIFdel{Comparative Set (Layered Routing) }%DIFDELCMD < & %%%
-\emph{\DIFdel{J. Neurosci.}} %DIFAUXCMD
-\DIFdel{45, 1234 }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{20 }%DIFDELCMD < & %%%
-\DIFdel{Payeur et al., 2021 }%DIFDELCMD < & %%%
-\DIFdel{In Silico (Dendritic Plasticity) }%DIFDELCMD < & %%%
-\DIFdel{Comparative Set (Burst Multiplexing) }%DIFDELCMD < & %%%
-\emph{\DIFdel{Nat. Neurosci.}} %DIFAUXCMD
-\DIFdel{24, 1010--1019 }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{21 }%DIFDELCMD < & %%%
-\DIFdel{Rao et al., 2024 }%DIFDELCMD < & %%%
-\DIFdel{Synthesis (Sensorimotor Neocortex) }%DIFDELCMD < & %%%
-\DIFdel{Canonical Extension (25-Year Synthesis) }%DIFDELCMD < & %%%
-\emph{\DIFdel{Nat. Neurosci.}} %DIFAUXCMD
-\DIFdel{27, 1221--1235 }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{22 }%DIFDELCMD < & %%%
-\DIFdel{Rao \& Ballard, 1999 }%DIFDELCMD < & %%%
-\DIFdel{In Silico (Hierarchical Model) }%DIFDELCMD < & %%%
-\DIFdel{Canonical Extension (Foundational Model) }%DIFDELCMD < & %%%
-\emph{\DIFdel{Nat. Neurosci.}} %DIFAUXCMD
-\DIFdel{2, 79--87 }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{23 }%DIFDELCMD < & %%%
-\DIFdel{Sacramento et al., 2018 }%DIFDELCMD < & %%%
-\DIFdel{In Silico (Dendritic Network) }%DIFDELCMD < & %%%
-\DIFdel{Comparative Set (Somatodendritic Model) }%DIFDELCMD < & %%%
-\emph{\DIFdel{NeurIPS}} %DIFAUXCMD
-\DIFdel{31, 8721--8731 }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{24 }%DIFDELCMD < & %%%
-\DIFdel{Spratling et al., 2008 }%DIFDELCMD < & %%%
-\DIFdel{In Silico (Biased Competition) }%DIFDELCMD < & %%%
-\DIFdel{Comparative Set (PC-BC Synthesis) }%DIFDELCMD < & %%%
-\emph{\DIFdel{Biol. Cybern.}} %DIFAUXCMD
-\DIFdel{98, 283--292 }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{25 }%DIFDELCMD < & %%%
-\DIFdel{Spratling et al., 2010 }%DIFDELCMD < & %%%
-\DIFdel{In Silico (V1 Microcircuit) }%DIFDELCMD < & %%%
-\DIFdel{Comparative Set (V1 Microcircuit Model) }%DIFDELCMD < & %%%
-\emph{\DIFdel{J. Neurosci.}} %DIFAUXCMD
-\DIFdel{30, 3531--3543 }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{26 }%DIFDELCMD < & %%%
-\DIFdel{Srinivasan et al., 1982 }%DIFDELCMD < & %%%
-\DIFdel{Fly Retina (Intracellular) }%DIFDELCMD < & %%%
-\DIFdel{Canonical Extension (Redundancy Baseline) }%DIFDELCMD < & %%%
-\emph{\DIFdel{Proc. R. Soc. Lond. B}} %DIFAUXCMD
-\DIFdel{216, 427 }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{27 }%DIFDELCMD < & %%%
-\DIFdel{VanDerveer et al., 2021 }%DIFDELCMD < & %%%
-\DIFdel{Human (Clinical EEG Cohort) }%DIFDELCMD < & %%%
-\DIFdel{Comparative Set (Sensory Gating Deficits) }%DIFDELCMD < & %%%
-\emph{\DIFdel{Schizophr. Bull.}} %DIFAUXCMD
-\DIFdel{47, 1385 }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{28 }%DIFDELCMD < & %%%
-\DIFdel{Wacongne et al., 2011 }%DIFDELCMD < & %%%
-\DIFdel{Human (Auditory MEG) }%DIFDELCMD < & %%%
-\DIFdel{Comparative Set (Hierarchical Rule MMN) }%DIFDELCMD < & %%%
-\emph{\DIFdel{PLoS Biol.}} %DIFAUXCMD
-\DIFdel{9, e1001189 }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{29 }%DIFDELCMD < & %%%
-\DIFdel{Wacongne et al., 2012 }%DIFDELCMD < & %%%
-\DIFdel{Human EEG \& Spiking Network }%DIFDELCMD < & %%%
-\DIFdel{Comparative Set (Auditory Oddball Model) }%DIFDELCMD < & %%%
-\emph{\DIFdel{J. Neurosci.}} %DIFAUXCMD
-\DIFdel{32, 3665--3678 }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{30 }%DIFDELCMD < & %%%
-\DIFdel{Westerberg \& Xiong, 2025 }%DIFDELCMD < & %%%
-\DIFdel{Primate V1/V4/IT (Laminar MUA) }%DIFDELCMD < & %%%
-\DIFdel{Primary Index Study (MaDeLaNe) }%DIFDELCMD < & %%%
-\emph{\DIFdel{bioRxiv}} %DIFAUXCMD
-\DIFdel{10.1101/2024.10.02 }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{31 }%DIFDELCMD < & %%%
-\DIFdel{Yamins et al., 2014 }%DIFDELCMD < & %%%
-\DIFdel{In Silico / Primate IT (HCNN) }%DIFDELCMD < & %%%
-\DIFdel{Comparative Set (Feedforward Baseline) }%DIFDELCMD < & %%%
-\emph{\DIFdel{PNAS}} %DIFAUXCMD
-\DIFdel{111, 8619--8624 }%DIFDELCMD < \\
+%DIFDELCMD < 1 & Attinger et al., 2017 & Mouse V1 (2-Photon $\text{Ca}^{2+}$) & Comparative Set (Visuomotor Mismatch) & \emph{Cell} 169, 1291--1302 \\
+%DIFDELCMD < 2 & Bakhtiari et al., 2021 & In Silico (Deep Neural Nets) & Comparative Set (Hierarchical Streams) & \emph{Nat. Commun.} 12, 25164 \\
+%DIFDELCMD < 3 & Bastos et al., 2012 & In Silico / Theory (Microcircuit) & Comparative Set (Canonical Microcircuit) & \emph{Neuron} 74, 695--708 \\
+%DIFDELCMD < 4 & Bastos et al., 2020 & Primate V1/V4/PFC (Laminar ECoG) & Comparative Set (Laminar Rhythms) & \emph{Neuron} 108, 124--137 \\
+%DIFDELCMD < 5 & Bekinschtein et al., 2009 & Human (Scalp EEG) & Comparative Set (LO vs GO Originator) & \emph{PNAS} 106, 1672--1677 \\
+%DIFDELCMD < 6 & Chao et al., 2018 & Primate Temporal/Frontal (ECoG) & Comparative Set (Large-Scale Hierarchy) & \emph{Nat. Commun.} 9, 3188 \\
+%DIFDELCMD < 7 & Friston et al., 2010 & Theory (Free Energy Principle) & Canonical Extension (Bayesian Inference) & \emph{Nat. Rev. Neurosci.} 11, 127 \\
+%DIFDELCMD < 8 & Furutachi et al., 2024 & Mouse V1 (2-Photon / Opto) & Comparative Set (VIP/SST Disinhibition) & \emph{Nature} 633, 398--406 \\
+%DIFDELCMD < 9 & Garrett et al., 2020 & Mouse V1 (2-Photon $\text{Ca}^{2+}$) & Comparative Set (Novelty vs Deviance) & \emph{eLife} 9, e50340 \\
+%DIFDELCMD < 10 & Greedy et al., 2022 & In Silico (Predictive Coding SNN) & Comparative Set (Error Backpropagation) & \emph{NeurIPS} 35, 24213--24225 \\
+%DIFDELCMD < 11 & Hertag et al., 2020 & In Silico (Spiking Interneurons) & Comparative Set (SST/PV Dynamics) & \emph{eLife} 9, e57541 \\
+%DIFDELCMD < 12 & Jiang et al., 2024 & In Silico (Energy-Based Model) & Comparative Set (Sequence Prediction) & \emph{PLOS Comput. Biol.} 20, e1011801 \\
+%DIFDELCMD < 13 & Keller et al., 2012 & Mouse V1 (2-Photon $\text{Ca}^{2+}$) & Comparative Set (Sensorimotor Mismatch) & \emph{Neuron} 74, 809--815 \\
+%DIFDELCMD < 14 & Keller et al., 2018 & Synthesis (Cortical Circuits) & Comparative Set (Circuit Review) & \emph{Neuron} 100, 424--435 \\
+%DIFDELCMD < 15 & Kiebel et al., 2008 & In Silico (Hierarchical Dynamics) & Comparative Set (Temporal Hierarchy) & \emph{PLoS Comput. Biol.} 4, e1000209 \\
+%DIFDELCMD < 16 & Lao et al., 2023 & Human (Auditory Scalp EEG) & Comparative Set (Omission Response) & \emph{Sci. Adv.} 9, eabq8657 \\
+%DIFDELCMD < 17 & Lee et al., 2025 & In Silico (Multi-Area Network) & Comparative Set (Primate Oscillations) & \emph{PLOS Comput. Biol.} 21, e1013469 \\
+%DIFDELCMD < 18 & Mikulasch et al., 2023 & In Silico / Theory (Plasticity) & Comparative Set (Dendritic Error Review) & \emph{Trends Neurosci.} 46, 45--59 \\
+%DIFDELCMD < 19 & Nejad et al., 2025 & Primate / In Silico (Laminar Model) & Comparative Set (Layered Routing) & \emph{J. Neurosci.} 45, 1234 \\
+%DIFDELCMD < 20 & Payeur et al., 2021 & In Silico (Dendritic Plasticity) & Comparative Set (Burst Multiplexing) & \emph{Nat. Neurosci.} 24, 1010--1019 \\
+%DIFDELCMD < 21 & Rao et al., 2024 & Synthesis (Sensorimotor Neocortex) & Canonical Extension (25-Year Synthesis) & \emph{Nat. Neurosci.} 27, 1221--1235 \\
+%DIFDELCMD < 22 & Rao \& Ballard, 1999 & In Silico (Hierarchical Model) & Canonical Extension (Foundational Model) & \emph{Nat. Neurosci.} 2, 79--87 \\
+%DIFDELCMD < 23 & Sacramento et al., 2018 & In Silico (Dendritic Network) & Comparative Set (Somatodendritic Model) & \emph{NeurIPS} 31, 8721--8731 \\
+%DIFDELCMD < 24 & Spratling et al., 2008 & In Silico (Biased Competition) & Comparative Set (PC-BC Synthesis) & \emph{Biol. Cybern.} 98, 283--292 \\
+%DIFDELCMD < 25 & Spratling et al., 2010 & In Silico (V1 Microcircuit) & Comparative Set (V1 Microcircuit Model) & \emph{J. Neurosci.} 30, 3531--3543 \\
+%DIFDELCMD < 26 & Srinivasan et al., 1982 & Fly Retina (Intracellular) & Canonical Extension (Redundancy Baseline) & \emph{Proc. R. Soc. Lond. B} 216, 427 \\
+%DIFDELCMD < 27 & VanDerveer et al., 2021 & Human (Clinical EEG Cohort) & Comparative Set (Sensory Gating Deficits) & \emph{Schizophr. Bull.} 47, 1385 \\
+%DIFDELCMD < 28 & Wacongne et al., 2011 & Human (Auditory MEG) & Comparative Set (Hierarchical Rule MMN) & \emph{PLoS Biol.} 9, e1001189 \\
+%DIFDELCMD < 29 & Wacongne et al., 2012 & Human EEG \& Spiking Network & Comparative Set (Auditory Oddball Model) & \emph{J. Neurosci.} 32, 3665--3678 \\
+%DIFDELCMD < 30 & Westerberg \& Xiong, 2025 & Primate V1/V4/IT (Laminar MUA) & Primary Index Study (MaDeLaNe) & \emph{bioRxiv} 10.1101/2024.10.02 \\
+%DIFDELCMD < 31 & Yamins et al., 2014 & In Silico / Primate IT (HCNN) & Comparative Set (Feedforward Baseline) & \emph{PNAS} 111, 8619--8624 \\
 %DIFDELCMD < \end{longtable}
 %DIFDELCMD < %%%
 \DIFdelend \DIFaddbegin \newpage
@@ -823,7 +442,7 @@ Global Oddball (GO) & An oddball that is not LO, often contextual, that is not c
 27 & VanDerveer et al., 2021 & Human (Clinical EEG Cohort) & Comparative Set (Sensory Gating Deficits) & \emph{Schizophr. Bull.} 47, 1385 \\
 28 & Wacongne et al., 2011 & Human (Auditory MEG) & Comparative Set (Hierarchical Rule MMN) & \emph{PLoS Biol.} 9, e1001189 \\
 29 & Wacongne et al., 2012 & Human EEG \& Spiking Network & Comparative Set (Auditory Oddball Model) & \emph{J. Neurosci.} 32, 3665--3678 \\
-30 & Westerberg \& Xiong, 2025 & Primate V1/V4/IT (Laminar MUA) & Primary Index Study (MaDeLaNe) & \emph{bioRxiv} 10.1101/2024.10.02 \\
+30 & Westerberg \& Xiong, 2025 & Primate and mouse (visual cortex hierarchy) & Primary Index Study (MaDeLaNe) & \emph{bioRxiv} 10.1101/2024.10.02 \\
 31 & Yamins et al., 2014 & In Silico / Primate IT (HCNN) & Comparative Set (Feedforward Baseline) & \emph{PNAS} 111, 8619--8624 \\
 \bottomrule
 \end{tabularx}
@@ -834,57 +453,21 @@ Global Oddball (GO) & An oddball that is not LO, often contextual, that is not c
 
 \DIFdelbegin %DIFDELCMD < \begin{longtable}[]{@{}lll@{}}
 %DIFDELCMD < \toprule
-%DIFDELCMD < %%%
-\textbf{\DIFdel{Model Name}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{Parameters}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{Architecture \& Provenance}} %DIFAUXCMD
-%DIFDELCMD < \\
+%DIFDELCMD < \textbf{Model Name} & \textbf{Parameters} & \textbf{Architecture \& Provenance} \\
 %DIFDELCMD < \midrule
 %DIFDELCMD < \endhead
 %DIFDELCMD < \bottomrule
 %DIFDELCMD < \endlastfoot
-%DIFDELCMD < %%%
-\DIFdel{gemma-3-27b-it }%DIFDELCMD < & %%%
-\DIFdel{27B }%DIFDELCMD < & %%%
-\DIFdel{Google DeepMind (Dense Transformer) }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{gemma-4-31b-it }%DIFDELCMD < & %%%
-\DIFdel{31B }%DIFDELCMD < & %%%
-\DIFdel{Google DeepMind (Extended Reasoning Architecture) }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{deepseek-r1-distill-llama-70b }%DIFDELCMD < & %%%
-\DIFdel{70B }%DIFDELCMD < & %%%
-\DIFdel{DeepSeek-AI / Meta Llama Distillation }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{gpt-oss-claude-4.5-sonnet }%DIFDELCMD < & %%%
-\DIFdel{20B }%DIFDELCMD < & %%%
-\DIFdel{Community Distillation / Reasoning }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{mistral-nemo-12b-thinking }%DIFDELCMD < & %%%
-\DIFdel{12B }%DIFDELCMD < & %%%
-\DIFdel{Mistral AI \& NVIDIA }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{olmo-3-32b-think }%DIFDELCMD < & %%%
-\DIFdel{32B }%DIFDELCMD < & %%%
-\DIFdel{Allen Institute for AI (Ai2) }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{phi-4-reasoning-plus }%DIFDELCMD < & %%%
-\DIFdel{14B }%DIFDELCMD < & %%%
-\DIFdel{Microsoft Research }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{qwen3-14b-gemini-3-pro }%DIFDELCMD < & %%%
-\DIFdel{14B }%DIFDELCMD < & %%%
-\DIFdel{Alibaba Cloud / Community Fine-tune }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{qwen3-14b-claude-4.5-sonnet }%DIFDELCMD < & %%%
-\DIFdel{14B }%DIFDELCMD < & %%%
-\DIFdel{Alibaba Cloud / Community Fine-tune }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{qwen3.5-40b-claude-4.5-opus }%DIFDELCMD < & %%%
-\DIFdel{40B }%DIFDELCMD < & %%%
-\DIFdel{Alibaba Cloud / High-Capacity MoE }%DIFDELCMD < \\
+%DIFDELCMD < gemma-3-27b-it & 27B & Google DeepMind (Dense Transformer) \\
+%DIFDELCMD < gemma-4-31b-it & 31B & Google DeepMind (Extended Reasoning Architecture) \\
+%DIFDELCMD < deepseek-r1-distill-llama-70b & 70B & DeepSeek-AI / Meta Llama Distillation \\
+%DIFDELCMD < gpt-oss-claude-4.5-sonnet & 20B & Community Distillation / Reasoning \\
+%DIFDELCMD < mistral-nemo-12b-thinking & 12B & Mistral AI \& NVIDIA \\
+%DIFDELCMD < olmo-3-32b-think & 32B & Allen Institute for AI (Ai2) \\
+%DIFDELCMD < phi-4-reasoning-plus & 14B & Microsoft Research \\
+%DIFDELCMD < qwen3-14b-gemini-3-pro & 14B & Alibaba Cloud / Community Fine-tune \\
+%DIFDELCMD < qwen3-14b-claude-4.5-sonnet & 14B & Alibaba Cloud / Community Fine-tune \\
+%DIFDELCMD < qwen3.5-40b-claude-4.5-opus & 40B & Alibaba Cloud / High-Capacity MoE \\
 %DIFDELCMD < \end{longtable}
 %DIFDELCMD < %%%
 \DIFdelend \DIFaddbegin \newpage
@@ -915,45 +498,15 @@ qwen3.5-40b-claude-4.5-opus & 40B & Alibaba Cloud / High-Capacity MoE \\
 
 \DIFdelbegin %DIFDELCMD < \begin{longtable}[]{@{}lllll@{}}
 %DIFDELCMD < \toprule
-%DIFDELCMD < %%%
-\textbf{\DIFdel{Evaluator Comparison}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{Paired $N$}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{Pearson $r$}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{MAE}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{Directional Concordance}} %DIFAUXCMD
-%DIFDELCMD < \\
+%DIFDELCMD < \textbf{Evaluator Comparison} & \textbf{Paired $N$} & \textbf{Pearson $r$} & \textbf{MAE} & \textbf{Directional Concordance} \\
 %DIFDELCMD < \midrule
 %DIFDELCMD < \endhead
 %DIFDELCMD < \bottomrule
 %DIFDELCMD < \endlastfoot
-%DIFDELCMD < %%%
-\DIFdel{Human--Human ($H_1$ vs $H_2$) }%DIFDELCMD < & %%%
-\DIFdel{299 }%DIFDELCMD < & %%%
-\DIFdel{0.390 }%DIFDELCMD < & %%%
-\DIFdel{0.308 }%DIFDELCMD < & %%%
-\DIFdel{88.96\% }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{Human Consensus vs LLM Council }%DIFDELCMD < & %%%
-\DIFdel{175 }%DIFDELCMD < & %%%
-\DIFdel{0.162 }%DIFDELCMD < & %%%
-\DIFdel{0.301 }%DIFDELCMD < & %%%
-\DIFdel{93.14\% }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{Council Inter-Model Average }%DIFDELCMD < & %%%
-\DIFdel{584 }%DIFDELCMD < & %%%
-\DIFdel{0.540 }%DIFDELCMD < & %%%
-\DIFdel{0.284 }%DIFDELCMD < & %%%
-\DIFdel{85.00\% }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{Shuffled Evidence (Null $H_0$) }%DIFDELCMD < & %%%
-\DIFdel{191 }%DIFDELCMD < & %%%
-\DIFdel{-0.087 }%DIFDELCMD < & %%%
-\DIFdel{0.662 }%DIFDELCMD < & %%%
-\DIFdel{56.54\% }%DIFDELCMD < \\
+%DIFDELCMD < Human--Human ($H_1$ vs $H_2$) & 299 & 0.390 & 0.308 & 88.96\% \\
+%DIFDELCMD < Human Consensus vs LLM Council & 175 & 0.162 & 0.301 & 93.14\% \\
+%DIFDELCMD < Council Inter-Model Average & 584 & 0.540 & 0.284 & 85.00\% \\
+%DIFDELCMD < Shuffled Evidence (Null $H_0$) & 191 & -0.087 & 0.662 & 56.54\% \\
 %DIFDELCMD < \end{longtable}
 %DIFDELCMD < %%%
 \DIFdelend \DIFaddbegin \vspace{1.5em}
@@ -965,13 +518,13 @@ qwen3.5-40b-claude-4.5-opus & 40B & Alibaba Cloud / High-Capacity MoE \\
 \begin{center}
 \begin{tabular}{@{}l c c c c c r@{}}
 \toprule
-\textbf{Evaluator Comparison} & \textbf{Level} & \textbf{Paired $N$} & \textbf{Pearson $r$} & \textbf{$p$} & \textbf{MAE} & \textbf{Concordance} \\
+\textbf{\DIFadd{Evaluator Comparison}} & \textbf{\DIFadd{Level}} & \textbf{\DIFadd{Paired $N$}} & \textbf{\DIFadd{Pearson $r$}} & \textbf{\DIFadd{$p$}} & \textbf{\DIFadd{MAE}} & \textbf{\DIFadd{Concordance}} \\
 \midrule
-Human--Human ($H_1$ vs $H_2$) & Factor cell & 299 & 0.390 & $<0.0001$ & 0.308 & 88.96\% \\
-Human Consensus vs LLM Council & Study level & 25 & 0.529 & $0.0125$ & --- & --- \\
-Human Consensus vs LLM Council & Factor cell & 175 & 0.162 & $0.0322$ & 0.301 & 93.14\% \\
-Council Inter-Model Average & Factor cell & 584 & 0.540 & $<0.0001$ & 0.284 & 85.00\% \\
-Shuffled Evidence (Null $H_0$) & Factor cell & 191 & -0.087 & $0.2314$ & 0.662 & 56.54\% \\
+\DIFadd{Human--Human ($H_1$ vs $H_2$) }& \DIFadd{Factor cell }& \DIFadd{299 }& \DIFadd{0.390 }& \DIFadd{$<0.0001$ }& \DIFadd{0.308 }& \DIFadd{88.96\% }\\
+\DIFadd{Human Consensus vs LLM Council }& \DIFadd{Study level }& \DIFadd{25 }& \DIFadd{0.529 }& \DIFadd{$0.0125$ }& \DIFadd{--- }& \DIFadd{--- }\\
+\DIFadd{Human Consensus vs LLM Council }& \DIFadd{Factor cell }& \DIFadd{175 }& \DIFadd{0.162 }& \DIFadd{$0.0322$ }& \DIFadd{0.301 }& \DIFadd{93.14\% }\\
+\DIFadd{Council Inter-Model Average }& \DIFadd{Factor cell }& \DIFadd{584 }& \DIFadd{0.540 }& \DIFadd{$<0.0001$ }& \DIFadd{0.284 }& \DIFadd{85.00\% }\\
+\DIFadd{Shuffled Evidence (Null $H_0$) }& \DIFadd{Factor cell }& \DIFadd{191 }& \DIFadd{-0.087 }& \DIFadd{$0.2314$ }& \DIFadd{0.662 }& \DIFadd{56.54\% }\\
 \bottomrule
 \end{tabular}
 \end{center}
@@ -983,51 +536,16 @@ Shuffled Evidence (Null $H_0$) & Factor cell & 191 & -0.087 & $0.2314$ & 0.662 &
 
 \DIFdelbegin %DIFDELCMD < \begin{longtable}[]{@{}lllll@{}}
 %DIFDELCMD < \toprule
-%DIFDELCMD < %%%
-\textbf{\DIFdel{Adjudication Class}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{Cells ($N$)}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{Human Supported}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{Council Supported}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{Primary Failure / Divergence Mode}} %DIFAUXCMD
-%DIFDELCMD < \\
+%DIFDELCMD < \textbf{Adjudication Class} & \textbf{Cells ($N$)} & \textbf{Human Supported} & \textbf{Council Supported} & \textbf{Primary Failure / Divergence Mode} \\
 %DIFDELCMD < \midrule
 %DIFDELCMD < \endhead
 %DIFDELCMD < \bottomrule
 %DIFDELCMD < \endlastfoot
-%DIFDELCMD < %%%
-\DIFdel{Theoretical Model / Synthesis }%DIFDELCMD < & %%%
-\DIFdel{15 }%DIFDELCMD < & %%%
-\DIFdel{100.0\% (15/15) }%DIFDELCMD < & %%%
-\DIFdel{86.7\% (13/15) }%DIFDELCMD < & %%%
-\DIFdel{Council magnitude attenuation on broad claims }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{Direct Empirical Electrophysiology }%DIFDELCMD < & %%%
-\DIFdel{7 }%DIFDELCMD < & %%%
-\DIFdel{100.0\% (7/7) }%DIFDELCMD < & %%%
-\DIFdel{71.4\% (5/7) }%DIFDELCMD < & %%%
-\DIFdel{Subtle cell-type specificity (SST vs PV gain) }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{Hierarchical / Multi-Area Studies }%DIFDELCMD < & %%%
-\DIFdel{5 }%DIFDELCMD < & %%%
-\DIFdel{80.0\% (4/5) }%DIFDELCMD < & %%%
-\DIFdel{60.0\% (3/5) }%DIFDELCMD < & %%%
-\DIFdel{Conflation of local vs global deviance scope }%DIFDELCMD < \\
+%DIFDELCMD < Theoretical Model / Synthesis & 15 & 100.0\% (15/15) & 86.7\% (13/15) & Council magnitude attenuation on broad claims \\
+%DIFDELCMD < Direct Empirical Electrophysiology & 7 & 100.0\% (7/7) & 71.4\% (5/7) & Subtle cell-type specificity (SST vs PV gain) \\
+%DIFDELCMD < Hierarchical / Multi-Area Studies & 5 & 80.0\% (4/5) & 60.0\% (3/5) & Conflation of local vs global deviance scope \\
 %DIFDELCMD < \midrule
-%DIFDELCMD < %%%
-\textbf{\DIFdel{Total Adjudicated Disagreements}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{27}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{96.3\% (26/27)}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{77.8\% (21/27)}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{Passage-grounded technical concordance}} %DIFAUXCMD
-%DIFDELCMD < \\
+%DIFDELCMD < \textbf{Total Adjudicated Disagreements} & \textbf{27} & \textbf{96.3\% (26/27)} & \textbf{77.8\% (21/27)} & \textbf{Passage-grounded technical concordance} \\
 %DIFDELCMD < \end{longtable}
 %DIFDELCMD < %%%
 \DIFdelend \DIFaddbegin \vspace{1.5em}
@@ -1056,10 +574,27 @@ Unsupported attribution & 6 & 20.0\% (6/30) & Subtype gain conflation ($N=3$), l
 
 \DIFdelbegin %DIFDELCMD < \begin{longtable}[]{@{}lllll@{}}
 %DIFDELCMD < \toprule
+%DIFDELCMD < \textbf{Experimental Condition} & \textbf{Calls ($N$)} & \textbf{Mean Score [$\pm$SD]} & \textbf{Displacement $\Delta_{\text{LO-GO}}$} & \textbf{Paper Ranking Stability} \\
+%DIFDELCMD < \midrule
+%DIFDELCMD < \endhead
+%DIFDELCMD < \bottomrule
+%DIFDELCMD < \endlastfoot
+%DIFDELCMD < $T = 0.00$ (Deterministic) & 279 & $0.463 \pm 0.381$ & $+0.041$ & Spearman $\rho_{\text{rank}} = 1.000$ (Baseline) \\
+%DIFDELCMD < $T = 0.35$ (Moderate) & 279 & $0.458 \pm 0.384$ & $+0.039$ & Spearman $\rho_{\text{rank}} = 0.9841$ \\
+%DIFDELCMD < $T = 0.70$ (Exploratory) & 279 & $0.451 \pm 0.392$ & $+0.036$ & Spearman $\rho_{\text{rank}} = 0.9677$ \\
+%DIFDELCMD < \midrule
+%DIFDELCMD < Repeat 1 & 279 & $0.460 \pm 0.382$ & $+0.040$ & Spearman $\rho_{\text{rank}} = 0.9818$ \\
+%DIFDELCMD < Repeat 2 & 279 & $0.457 \pm 0.386$ & $+0.038$ & Spearman $\rho_{\text{rank}} = 0.9782$ \\
+%DIFDELCMD < Repeat 3 & 279 & $0.455 \pm 0.389$ & $+0.038$ & Spearman $\rho_{\text{rank}} = 0.9745$ \\
+%DIFDELCMD < \midrule
+%DIFDELCMD < Westerberg \& Xiong (2025) & --- & Divergent Outlier & $\Delta = -0.400$ & Rank 28--29/31 across all $T$ conditions \\
+%DIFDELCMD < Leave-One-Model-Out (LOMO) & 10 folds & $\Delta_{\text{Total}} \in [-0.105, -0.093]$ & Negative throughout & H2 $\Delta \in [-0.228, -0.208]$ \\
+%DIFDELCMD < \end{longtable}
 %DIFDELCMD < %%%
 \DIFdelend \DIFaddbegin \newpage
+\DIFaddend 
 
-\begingroup
+\DIFaddbegin \begingroup
 \small
 \setlength{\tabcolsep}{4pt}
 \noindent\begin{tabularx}{\textwidth}{@{}p{2.2in} c c c >{\raggedright\arraybackslash}X@{}}
@@ -1080,123 +615,29 @@ Unsupported attribution & 6 & 20.0\% (6/30) & Subtype gain conflation ($N=3$), l
 \endgroup
 \vspace{0.4em}
 
-\noindent\DIFaddend \textbf{\DIFdelbegin \DIFdel{Experimental Condition}\DIFdelend \DIFaddbegin \DIFadd{Supplementary Table S9:}\DIFaddend } \DIFdelbegin %DIFDELCMD < & %%%
-\textbf{\DIFdel{Calls ($N$)}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{Mean Score }%DIFDELCMD < [%%%
-\DIFdel{$\pm$SD}%DIFDELCMD < ]%%%
-} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{Displacement $\Delta_{\text{LO-GO}}$}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{Paper Ranking Stability}} %DIFAUXCMD
-%DIFDELCMD < \\
-%DIFDELCMD < \midrule
-%DIFDELCMD < \endhead
-%DIFDELCMD < \bottomrule
-%DIFDELCMD < \endlastfoot
-%DIFDELCMD < %%%
-\DIFdel{$T = 0.00$ (Deterministic) }%DIFDELCMD < & %%%
-\DIFdelend \DIFaddbegin \DIFadd{Factorial Robustness Analysis across Sampling Temperatures and Stochastic Replicates for the Complete Evaluation Model (}\texttt{\DIFadd{gemma-4-31b-it}}\DIFadd{, }\DIFaddend 279\DIFdelbegin %DIFDELCMD < & %%%
-\DIFdel{$0.463 \pm 0.381$ }%DIFDELCMD < & %%%
-\DIFdel{$+0.041$ }%DIFDELCMD < & %%%
-\DIFdel{Spearman $\rho_{\text{rank}} = 1.000$ (Baseline) }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{$T = 0.35$ (Moderate) }%DIFDELCMD < & %%%
-\DIFdelend \DIFaddbegin \DIFadd{/}\DIFaddend 279 \DIFdelbegin %DIFDELCMD < & %%%
-\DIFdel{$0.458 \pm 0.384$ }%DIFDELCMD < & %%%
-\DIFdel{$+0.039$ }%DIFDELCMD < & %%%
-\DIFdel{Spearman $\rho_{\text{rank}} = 0.9841$ }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{$T = 0.70$ (Exploratory)}%DIFDELCMD < & %%%
-\DIFdel{279 }%DIFDELCMD < & %%%
-\DIFdel{$0.451 \pm 0.392$ }%DIFDELCMD < & %%%
-\DIFdel{$+0.036$ }%DIFDELCMD < & %%%
-\DIFdel{Spearman $\rho_{\text{rank}} = 0.9677$ }%DIFDELCMD < \\
-%DIFDELCMD < \midrule
-%DIFDELCMD < %%%
-\DIFdel{Repeat 1 }%DIFDELCMD < & %%%
-\DIFdel{279 }%DIFDELCMD < & %%%
-\DIFdel{$0.460 \pm 0.382$ }%DIFDELCMD < & %%%
-\DIFdel{$+0.040$ }%DIFDELCMD < & %%%
-\DIFdel{Spearman $\rho_{\text{rank}} = 0.9818$ }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{Repeat 2 }%DIFDELCMD < & %%%
-\DIFdel{279 }%DIFDELCMD < & %%%
-\DIFdel{$0.457 \pm 0.386$ }%DIFDELCMD < & %%%
-\DIFdel{$+0.038$ }%DIFDELCMD < & %%%
-\DIFdel{Spearman $\rho_{\text{rank}} = 0.9782$ }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{Repeat }\DIFdelend \DIFaddbegin \DIFadd{factorial conditions). Quantitative factorial statistics are reported exclusively for }\texttt{\DIFadd{gemma-4-31b-it}} \DIFadd{because it completed full factorial coverage across all 31 papers $\times$ }\DIFaddend 3 \DIFdelbegin %DIFDELCMD < & %%%
-\DIFdelend \DIFaddbegin \DIFadd{temperatures $\times$ 3 repeats. Extended chain-of-thought models (}\texttt{\DIFadd{phi-4-reasoning-plus}} \DIFadd{and }\texttt{\DIFadd{olmo-3-32b-think}}\DIFadd{) completed 130/}\DIFaddend 279 \DIFdelbegin %DIFDELCMD < & %%%
-\DIFdel{$0.455 \pm 0.389$ }%DIFDELCMD < & %%%
-\DIFdel{$+0.038$ }%DIFDELCMD < & %%%
-\DIFdel{Spearman $\rho_{\text{rank}} = 0.9745$ }%DIFDELCMD < \\
-%DIFDELCMD < \midrule
-%DIFDELCMD < %%%
-\DIFdel{Westerberg \& Xiong (2025) }%DIFDELCMD < & %%%
-\DIFdel{--- }%DIFDELCMD < & %%%
-\DIFdel{Divergent Outlier }%DIFDELCMD < & %%%
-\DIFdel{$\Delta = -0.400$ }%DIFDELCMD < & %%%
-\DIFdel{Rank 28--29/31 across all $T$ conditions }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{Leave-One-Model-Out (LOMO)}%DIFDELCMD < & %%%
-\DIFdel{10 folds }%DIFDELCMD < & %%%
-\DIFdel{$\Delta_{\text{Total}} \in [-0.105, -0.093]$ }%DIFDELCMD < & %%%
-\DIFdel{Negative throughout }%DIFDELCMD < & %%%
-\DIFdel{H2 $\Delta \in [-0.228, -0.208]$ }%DIFDELCMD < \\
-%DIFDELCMD < \end{longtable}
-%DIFDELCMD < %%%
-\DIFdelend \DIFaddbegin \DIFadd{and 30/279 calls, respectively, but frequently exhausted dynamic generation token budgets during chain-of-thought reasoning prior to emitting the terminal JSON scoring block, precluding equivalent comparative factorial statistics. Paper ranking stability measures Spearman correlation between paper mean scores across conditions ($N=29$ evaluable papers).
-}\DIFaddend 
-
-\DIFaddbegin \vspace{1.5em}
-
-\begingroup
-\small
-\noindent\DIFaddend \textbf{\DIFdelbegin \DIFdel{Supplementary Table S9}\DIFdelend \DIFaddbegin \DIFadd{Panel A}\DIFaddend : \DIFaddbegin \DIFadd{Paired Score Sensitivity to Identity Removal and Evidence Restriction}\DIFaddend }
-\DIFdelbegin \DIFdel{Factorial Robustness Analysis across 837 LLM inference calls including Paper Ranking and LOMO Sensitivity .
-}\DIFdelend \DIFaddbegin \vspace{0.2em}
-\DIFaddend 
+\noindent\DIFaddend \textbf{Supplementary Table S9:} Factorial Robustness Analysis across \DIFdelbegin \DIFdel{837 LLM inference callsincluding Paper Ranking and LOMO Sensitivity}\DIFdelend \DIFaddbegin \DIFadd{Sampling Temperatures and Stochastic Replicates for the Complete Evaluation Model (}\texttt{\DIFadd{gemma-4-31b-it}}\DIFadd{, 279/279 factorial conditions). Quantitative factorial statistics are reported exclusively for }\texttt{\DIFadd{gemma-4-31b-it}} \DIFadd{because it completed full factorial coverage across all 31 papers $\times$ 3 temperatures $\times$ 3 repeats. Extended chain-of-thought models (}\texttt{\DIFadd{phi-4-reasoning-plus}} \DIFadd{and }\texttt{\DIFadd{olmo-3-32b-think}}\DIFadd{) completed 130/279 and 30/279 calls, respectively, but frequently exhausted dynamic generation token budgets during chain-of-thought reasoning prior to emitting the terminal JSON scoring block, precluding equivalent comparative factorial statistics. Paper ranking stability measures Spearman correlation between paper mean scores across conditions ($N=29$ evaluable papers)}\DIFaddend .
 
 \DIFdelbegin %DIFDELCMD < \begin{longtable}[]{@{}lllll@{}}
 %DIFDELCMD < \toprule
-%DIFDELCMD < %%%
-\textbf{\DIFdel{Evidence Manipulation}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{Calls ($N$)}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{Mean LO Score}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{Mean GO Score}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{Displacement $\Delta_{\text{LO-GO}}$}} %DIFAUXCMD
-%DIFDELCMD < \\
+%DIFDELCMD < \textbf{Evidence Manipulation} & \textbf{Calls ($N$)} & \textbf{Mean LO Score} & \textbf{Mean GO Score} & \textbf{Displacement $\Delta_{\text{LO-GO}}$} \\
 %DIFDELCMD < \midrule
 %DIFDELCMD < \endhead
 %DIFDELCMD < \bottomrule
 %DIFDELCMD < \endlastfoot
-%DIFDELCMD < %%%
-\DIFdel{Intact Evidence (FULL ) }%DIFDELCMD < & %%%
-\DIFdel{18 }%DIFDELCMD < & %%%
-\DIFdel{$0.512 \pm 0.081$ }%DIFDELCMD < & %%%
-\DIFdel{$0.474 \pm 0.076$ }%DIFDELCMD < & %%%
-\DIFdel{$+0.038$ ($\text{LO} > \text{GO}$) }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{Shuffled Evidence ($H_0$) }%DIFDELCMD < & %%%
-\DIFdel{18 }%DIFDELCMD < & %%%
-\DIFdel{$0.489 \pm 0.092$ }%DIFDELCMD < & %%%
-\DIFdel{$0.493 \pm 0.088$ }%DIFDELCMD < & %%%
-\DIFdel{$-0.004$ ($\text{Neutral}$) }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{Prior Only(Zero Evidence) }%DIFDELCMD < & %%%
-\DIFdel{18 }%DIFDELCMD < & %%%
-\DIFdel{$0.450 \pm 0.110$ }%DIFDELCMD < & %%%
-\DIFdel{$0.450 \pm 0.108$ }%DIFDELCMD < & %%%
-\DIFdel{$+0.000$ ($\text{Null}$)}%DIFDELCMD < \\
+%DIFDELCMD < Intact Evidence (FULL) & 18 & $0.512 \pm 0.081$ & $0.474 \pm 0.076$ & $+0.038$ ($\text{LO} > \text{GO}$) \\
+%DIFDELCMD < Shuffled Evidence ($H_0$) & 18 & $0.489 \pm 0.092$ & $0.493 \pm 0.088$ & $-0.004$ ($\text{Neutral}$) \\
+%DIFDELCMD < Prior Only (Zero Evidence) & 18 & $0.450 \pm 0.110$ & $0.450 \pm 0.108$ & $+0.000$ ($\text{Null}$) \\
 %DIFDELCMD < \end{longtable}
 %DIFDELCMD < %%%
-\DIFdelend \DIFaddbegin \noindent\begin{tabularx}{\textwidth}{@{}l c c c >{\raggedright\arraybackslash}X@{}}
+\DIFdelend \DIFaddbegin \vspace{1.5em}
+\DIFaddend 
+
+\DIFaddbegin \begingroup
+\small
+\noindent\textbf{\DIFadd{Panel A: Paired Score Sensitivity to Identity Removal and Evidence Restriction}}
+\vspace{0.2em}
+
+\noindent\begin{tabularx}{\textwidth}{@{}l c c c >{\raggedright\arraybackslash}X@{}}
 \toprule
 \textbf{Comparison} & \textbf{Paired Cells ($N$)} & \textbf{Pearson $r$} & \textbf{MAE} & \textbf{Scientific Interpretation} \\
 \midrule
@@ -1204,9 +645,8 @@ FULL vs MASKED Text & 112 & 0.9937 & 0.0089 & Tests dependence on explicit publi
 FULL vs TITLE/ABSTRACT Only & 88 & 0.7274 & 0.0758 & Tests sensitivity to restriction of available paper evidence \\
 \bottomrule
 \end{tabularx}
-\DIFaddend 
 
-\DIFaddbegin \vspace{0.8em}
+\vspace{0.8em}
 \noindent\textbf{\DIFadd{Panel B: Title/Abstract-Only Sensitivity by Hypothesis Family}}
 \vspace{0.2em}
 
@@ -1220,53 +660,22 @@ Hypothesis 3 (Ubiquity) & 20 & 1.0000 & 0.0000 & 2 papers; insufficient coverage
 \bottomrule
 \end{tabularx}
 
-\vspace{0.8em}
-\noindent\textbf{\DIFadd{Panel C: Zero-Manuscript-Evidence Control (Prior Only)}}
-\vspace{0.2em}
-
-\noindent\begin{tabularx}{\textwidth}{@{}l c c c >{\raggedright\arraybackslash}X@{}}
-\toprule
-\textbf{Input Condition} & \textbf{Calls ($N$)} & \textbf{LO Mean [$\pm$SD]} & \textbf{GO Mean [$\pm$SD]} & \textbf{Context Contrast ($\Delta_{\text{LO}-\text{GO}}$)} \\
-\midrule
-Intact Evidence (FULL Reference) & 18 & $0.512 \pm 0.081$ & $0.474 \pm 0.076$ & $+0.038$ (Active context differentiation) \\
-Prior Only (Zero Manuscript Evidence) & 18 & $0.450 \pm 0.110$ & $0.450 \pm 0.108$ & $\phantom{+}0.000$ (Parity across contexts) \\
-\bottomrule
-\end{tabularx}
 \endgroup
 \vspace{0.4em}
 
-\noindent\DIFaddend \textbf{Supplementary Table S10:} \DIFdelbegin \DIFdel{Evidence Grounding vs. Prior Bias Sensitivity Analysis (54 Calls)}\DIFdelend \DIFaddbegin \DIFadd{Evidence Availability, Publication-Identity, and Prior-Only Sensitivity Analyses. De-identifying full manuscript text produced minimal score adjustments (FULL vs MASKED, Panel A), whereas restricting available evidence to titles and abstracts produced larger deviations (FULL vs TITLE/ABSTRACT Only, Panel A) with the largest attenuation in predictive suppression mechanisms (Panel B)}\DIFaddend . \DIFaddbegin \DIFadd{In the zero-manuscript-evidence condition (Panel C), models retained baseline affirmative support from the ontology and task framing, but the Local vs. Global Oddball context differentiation observed under intact manuscript evidence was completely absent. Title/abstract-only Hypothesis 3 coverage was limited to 20 paired cells from two papers and is therefore not interpreted as evidence of general invariance across the literature.
+\noindent\DIFaddend \textbf{Supplementary Table S10:} Evidence \DIFdelbegin \DIFdel{Grounding vs. Prior Bias Sensitivity Analysis (54 Calls).
+}\DIFdelend \DIFaddbegin \DIFadd{Availability and Publication-Identity Sensitivity Analyses. De-identifying full manuscript text produced minimal score adjustments (FULL vs MASKED, Panel A), whereas restricting available evidence to titles and abstracts produced larger deviations (FULL vs TITLE/ABSTRACT Only, Panel A) with the largest attenuation in predictive suppression mechanisms (Panel B). Title/abstract-only Hypothesis 3 coverage was limited to 20 paired cells from two papers; the resulting $r=1.000$ and $\text{MAE}=0.000$ reflect identical scores in this sparse subset and are not interpreted as evidence of general invariance across the literature.
 }\DIFaddend 
 
 \DIFdelbegin %DIFDELCMD < \begin{longtable}[]{@{}lllll@{}}
 %DIFDELCMD < \toprule
-%DIFDELCMD < %%%
-\textbf{\DIFdel{Ablation Condition}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{Paired Cells ($N$)}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{Pearson $r$}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{MAE}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{Displacement $\Delta_{\text{LO-GO}}$}} %DIFAUXCMD
-%DIFDELCMD < \\
+%DIFDELCMD < \textbf{Ablation Condition} & \textbf{Paired Cells ($N$)} & \textbf{Pearson $r$} & \textbf{MAE} & \textbf{Displacement $\Delta_{\text{LO-GO}}$} \\
 %DIFDELCMD < \midrule
 %DIFDELCMD < \endhead
 %DIFDELCMD < \bottomrule
 %DIFDELCMD < \endlastfoot
-%DIFDELCMD < %%%
-\DIFdel{FULL Baseline (With Figures) }%DIFDELCMD < & %%%
-\DIFdel{533 }%DIFDELCMD < & %%%
-\DIFdel{1.000 }%DIFDELCMD < & %%%
-\DIFdel{0.000 }%DIFDELCMD < & %%%
-\DIFdel{$+0.0408$ }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{NO\_FIGURE (Figures Stripped) }%DIFDELCMD < & %%%
-\DIFdel{533 }%DIFDELCMD < & %%%
-\DIFdel{0.8539 }%DIFDELCMD < & %%%
-\DIFdel{0.2253 }%DIFDELCMD < & %%%
-\DIFdel{$+0.0565$ }%DIFDELCMD < \\
+%DIFDELCMD < FULL Baseline (With Figures) & 533 & 1.000 & 0.000 & $+0.0408$ \\
+%DIFDELCMD < NO\_FIGURE (Figures Stripped) & 533 & 0.8539 & 0.2253 & $+0.0565$ \\
 %DIFDELCMD < \end{longtable}
 %DIFDELCMD < %%%
 \DIFdelend \DIFaddbegin \vspace{1.5em}
@@ -1290,81 +699,21 @@ NO\_FIGURE (Figures Stripped) & 533 & 0.8539 & 0.2253 & 99.42\% (518/521 non-zer
 
 \DIFdelbegin %DIFDELCMD < \begin{longtable}[]{@{}lllll@{}}
 %DIFDELCMD < \toprule
-%DIFDELCMD < %%%
-\textbf{\DIFdel{Dimension}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{Stratum}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{Papers ($N$)}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{Council $\Delta_{\text{LO-GO}}$}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{Directional Trend}} %DIFAUXCMD
-%DIFDELCMD < \\
+%DIFDELCMD < \textbf{Dimension} & \textbf{Stratum} & \textbf{Papers ($N$)} & \textbf{Council $\Delta_{\text{LO-GO}}$} & \textbf{Directional Trend} \\
 %DIFDELCMD < \midrule
 %DIFDELCMD < \endhead
 %DIFDELCMD < \bottomrule
 %DIFDELCMD < \endlastfoot
-%DIFDELCMD < %%%
-\DIFdel{Study Type }%DIFDELCMD < & %%%
-\DIFdel{Empirical }%DIFDELCMD < & %%%
-\DIFdel{13 }%DIFDELCMD < & %%%
-\DIFdel{$-0.009$ }%DIFDELCMD < & %%%
-\DIFdel{$\text{GO} > \text{LO}$ }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{Study Type }%DIFDELCMD < & %%%
-\DIFdel{Computational / Theory }%DIFDELCMD < & %%%
-\DIFdel{18 }%DIFDELCMD < & %%%
-\DIFdel{$-0.013$ }%DIFDELCMD < & %%%
-\DIFdel{$\text{GO} > \text{LO}$ }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{Modality }%DIFDELCMD < & %%%
-\DIFdel{In Silico }%DIFDELCMD < & %%%
-\DIFdel{19 }%DIFDELCMD < & %%%
-\DIFdel{$-0.013$ }%DIFDELCMD < & %%%
-\DIFdel{$\text{GO} > \text{LO}$ }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{Modality }%DIFDELCMD < & %%%
-\DIFdel{Human In Vivo }%DIFDELCMD < & %%%
-\DIFdel{7 }%DIFDELCMD < & %%%
-\DIFdel{$-0.059$ }%DIFDELCMD < & %%%
-\DIFdel{$\text{GO} > \text{LO}$ }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{Modality }%DIFDELCMD < & %%%
-\DIFdel{Animal In Vivo }%DIFDELCMD < & %%%
-\DIFdel{5 }%DIFDELCMD < & %%%
-\DIFdel{$+0.087$ }%DIFDELCMD < & %%%
-\DIFdel{$\text{LO} > \text{GO}$ }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{Publication Era }%DIFDELCMD < & %%%
-\DIFdel{1982--2014 }%DIFDELCMD < & %%%
-\DIFdel{12 }%DIFDELCMD < & %%%
-\DIFdel{$-0.024$ }%DIFDELCMD < & %%%
-\DIFdel{$\text{GO} > \text{LO}$ }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{Publication Era }%DIFDELCMD < & %%%
-\DIFdel{2015--2020 }%DIFDELCMD < & %%%
-\DIFdel{7 }%DIFDELCMD < & %%%
-\DIFdel{$-0.041$ }%DIFDELCMD < & %%%
-\DIFdel{$\text{GO} > \text{LO}$ }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{Publication Era }%DIFDELCMD < & %%%
-\DIFdel{2021--2025 }%DIFDELCMD < & %%%
-\DIFdel{12 }%DIFDELCMD < & %%%
-\DIFdel{$+0.038$ }%DIFDELCMD < & %%%
-\DIFdel{$\text{LO} > \text{GO}$ }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{Publication Status }%DIFDELCMD < & %%%
-\DIFdel{Peer-Reviewed Journal }%DIFDELCMD < & %%%
-\DIFdel{30 }%DIFDELCMD < & %%%
-\DIFdel{$-0.010$ }%DIFDELCMD < & %%%
-\DIFdel{$\text{GO} > \text{LO}$ }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{Publication Status }%DIFDELCMD < & %%%
-\DIFdel{Preprint (Westerberg \& Xiong 2025) }%DIFDELCMD < & %%%
-\DIFdel{1 }%DIFDELCMD < & %%%
-\DIFdel{$-0.400$ }%DIFDELCMD < & %%%
-\DIFdel{$\text{GO} \gg \text{LO}$ }%DIFDELCMD < \\
+%DIFDELCMD < Study Type & Empirical & 13 & $-0.009$ & $\text{GO} > \text{LO}$ \\
+%DIFDELCMD < Study Type & Computational / Theory & 18 & $-0.013$ & $\text{GO} > \text{LO}$ \\
+%DIFDELCMD < Modality & In Silico & 19 & $-0.013$ & $\text{GO} > \text{LO}$ \\
+%DIFDELCMD < Modality & Human In Vivo & 7 & $-0.059$ & $\text{GO} > \text{LO}$ \\
+%DIFDELCMD < Modality & Animal In Vivo & 5 & $+0.087$ & $\text{LO} > \text{GO}$ \\
+%DIFDELCMD < Publication Era & 1982--2014 & 12 & $-0.024$ & $\text{GO} > \text{LO}$ \\
+%DIFDELCMD < Publication Era & 2015--2020 & 7 & $-0.041$ & $\text{GO} > \text{LO}$ \\
+%DIFDELCMD < Publication Era & 2021--2025 & 12 & $+0.038$ & $\text{LO} > \text{GO}$ \\
+%DIFDELCMD < Publication Status & Peer-Reviewed Journal & 30 & $-0.010$ & $\text{GO} > \text{LO}$ \\
+%DIFDELCMD < Publication Status & Preprint (Westerberg \& Xiong 2025) & 1 & $-0.400$ & $\text{GO} \gg \text{LO}$ \\
 %DIFDELCMD < \end{longtable}
 %DIFDELCMD < %%%
 \DIFdelend \DIFaddbegin \newpage
@@ -1397,79 +746,22 @@ Publication Status & Preprint (Westerberg \& Xiong 2025) & 1 & $0.166$ & $-0.244
 
 \DIFdelbegin %DIFDELCMD < \begin{longtable}[]{@{}lllll@{}}
 %DIFDELCMD < \toprule
-%DIFDELCMD < %%%
-\textbf{\DIFdel{Validation Axis}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{Evaluated Figures ($N$)}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{Correct}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{Partial / Minor Error}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{Overall Accuracy Rate}} %DIFAUXCMD
-%DIFDELCMD < \\
+%DIFDELCMD < \textbf{Validation Axis} & \textbf{Evaluated Figures ($N$)} & \textbf{Correct} & \textbf{Partial / Minor Error} & \textbf{Overall Accuracy Rate} \\
 %DIFDELCMD < \midrule
 %DIFDELCMD < \endhead
 %DIFDELCMD < \bottomrule
 %DIFDELCMD < \endlastfoot
-%DIFDELCMD < %%%
-\DIFdel{Axis A: Numerical Trend \& Data Extraction }%DIFDELCMD < & %%%
-\DIFdel{10 }%DIFDELCMD < & %%%
-\DIFdel{9 }%DIFDELCMD < & %%%
-\DIFdel{1 (Minor plot type phrasing) }%DIFDELCMD < & %%%
-\DIFdel{100.0\% PASS ($10/10$) }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{Axis B: Empirical Effect Direction }%DIFDELCMD < & %%%
-\DIFdel{10 }%DIFDELCMD < & %%%
-\DIFdel{10 }%DIFDELCMD < & %%%
-\DIFdel{0 }%DIFDELCMD < & %%%
-\DIFdel{100.0\% Correct ($10/10$) }%DIFDELCMD < \\
-%DIFDELCMD < %%%
-\DIFdel{Axis C: HPC-36 Ontology Factor Mapping }%DIFDELCMD < & %%%
-\DIFdel{10 }%DIFDELCMD < & %%%
-\DIFdel{9 }%DIFDELCMD < & %%%
-\DIFdel{1 (Partial invertebrate mapping) }%DIFDELCMD < & %%%
-\DIFdel{100.0\% PASS ($10/10$) }%DIFDELCMD < \\
+%DIFDELCMD < Axis A: Numerical Trend \& Data Extraction & 10 & 9 & 1 (Minor plot type phrasing) & 100.0\% PASS ($10/10$) \\
+%DIFDELCMD < Axis B: Empirical Effect Direction & 10 & 10 & 0 & 100.0\% Correct ($10/10$) \\
+%DIFDELCMD < Axis C: HPC-36 Ontology Factor Mapping & 10 & 9 & 1 (Partial invertebrate mapping) & 100.0\% PASS ($10/10$) \\
 %DIFDELCMD < \midrule
-%DIFDELCMD < %%%
-\textbf{\DIFdel{Overall Manual Validation Outcome}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{10 Figures}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{10/10 PASS}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{0 Fatal Inversions}} %DIFAUXCMD
-%DIFDELCMD < & %%%
-\textbf{\DIFdel{100.0\% PASS}} %DIFAUXCMD
-%DIFDELCMD < \\
+%DIFDELCMD < \textbf{Overall Manual Validation Outcome} & \textbf{10 Figures} & \textbf{10/10 PASS} & \textbf{0 Fatal Inversions} & \textbf{100.0\% PASS} \\
 %DIFDELCMD < \end{longtable}
 %DIFDELCMD < %%%
 \DIFdelend \DIFaddbegin \vspace{1.5em}
 \DIFaddend 
 
 \DIFaddbegin \begingroup
-\small
-\setlength{\tabcolsep}{3pt}
-\noindent\begin{tabularx}{\textwidth}{@{}p{1.7in} c c c >{\centering\arraybackslash}X@{}}
-\toprule
-\textbf{Validation Axis} & \textbf{Evaluated ($N$)} & \textbf{Strictly Correct} & \textbf{Partial / Minor} & \textbf{Audit Pass Rate} \\
-\midrule
-Axis A: Numerical Trend \& Data Extraction & 10 & 9 & 1 (Minor phrasing) & 100.0\% PASS ($10/10$) \\
-Axis B: Empirical Effect Direction & 10 & 10 & 0 & 100.0\% PASS ($10/10$) \\
-Axis C: HPC-36 Ontology Factor Mapping & 10 & 9 & 1 (Invertebrate) & 100.0\% PASS ($10/10$) \\
-\midrule
-\textbf{Overall Manual Validation Outcome} & \textbf{10 Figures} & \textbf{10/10} & \textbf{0 Fatal Inversions} & \textbf{100.0\% PASS} \\
-\bottomrule
-\end{tabularx}
-\endgroup
-\vspace{0.4em}
-
-\noindent\DIFaddend \textbf{Supplementary Table S13:} Manual Expert Validation Summary of Generated Multimodal Figure Descriptions ($N=10$ \DIFdelbegin \DIFdel{prespecified }\DIFdelend \DIFaddbegin \DIFadd{representative }\DIFaddend figures audited against \DIFdelbegin \DIFdel{primary-source PDFs)}\DIFdelend \DIFaddbegin \DIFadd{primary source PDFs). All 10 figures met the prespecified audit criterion (Audit Pass Rate: 100.0\%); minor phrasing and partial ontology mappings are reported separately.
-}
-
-\vspace{1.5em}
-
-\begingroup
 \footnotesize
 \setlength{\tabcolsep}{2.5pt}
 \noindent\begin{tabularx}{\textwidth}{@{}l c c c c >{\centering\arraybackslash}X r@{}}
@@ -1488,7 +780,7 @@ Axis C: HPC-36 Ontology Factor Mapping & 10 & 9 & 1 (Invertebrate) & 100.0\% PAS
 \endgroup
 \vspace{0.4em}
 
-\noindent\textbf{\DIFadd{Supplementary Table S14:}} \DIFadd{Primary Paper-Level Hypothesis Calibration and Concordance ($K=2$ Human Consensus vs. Autonomous Council). Analysis is restricted to independent papers where both human experts ($K=2$) evaluated mechanisms within the specific hypothesis. Council models were averaged within paper first. SEM denotes standard error across independent papers ($\text{SD}/\sqrt{N}$). Paired differences (Human$-$Council mean difference) evaluate systematic score attenuation. Paired $t$-tests ($t(df)$) and two-sided $p$-values evaluate the difference in mean support.
+\noindent\DIFaddend \textbf{Supplementary Table \DIFdelbegin \DIFdel{S13}\DIFdelend \DIFaddbegin \DIFadd{S14}\DIFaddend :} \DIFdelbegin \DIFdel{Manual Expert Validation Summary of Generated Multimodal Figure Descriptions ($N=10$ prespecified figures audited against primary-source PDFs)}\DIFdelend \DIFaddbegin \DIFadd{Primary Paper-Level Hypothesis Calibration and Concordance ($K=2$ Human Consensus vs. Autonomous Council). Analysis is restricted to independent papers where both human experts ($K=2$) evaluated mechanisms within the specific hypothesis. Council models were averaged within paper first. SEM denotes standard error across independent papers ($\text{SD}/\sqrt{N}$). Paired differences (Human$-$Council mean difference) evaluate systematic score attenuation. Paired $t$-tests ($t(df)$) and two-sided $p$-values evaluate the difference in mean support.
 }
 
 \vspace{1.5em}
